@@ -87,8 +87,9 @@ export default function Contact() {
                 </div>
               </div>
 
-              <button 
-                type="submit" 
+              <button
+                suppressHydrationWarning
+                type="submit"
                 disabled={isSubmitting}
                 className="w-full bg-primary hover:bg-accent-dark text-white font-bold py-4 rounded-xl transition-all shadow-md hover:shadow-lg disabled:opacity-70 disabled:cursor-not-allowed"
               >

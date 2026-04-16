@@ -6,7 +6,7 @@ import Link from 'next/link';
 
 export default function Hero() {
   return (
-    <section className="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-[#050314] text-white">
+    <section className="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-[#0A1520] text-white">
       {/* Background Decorative Elements */}
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
         <div className="absolute -top-40 -right-40 w-[800px] h-[800px] rounded-full bg-accent/10 blur-[120px] animate-pulse"></div>
@@ -23,14 +23,14 @@ export default function Hero() {
             transition={{ duration: 0.8, ease: "easeOut" }}
             className="max-w-2xl"
           >
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-[#8776E5] font-semibold text-sm mb-8 backdrop-blur-md">
-              <span className="flex h-2 w-2 rounded-full bg-[#8776E5] animate-pulse"></span>
-              The &quot;Netflix of Loyalty&quot; is here
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-[#D98943] font-semibold text-sm mb-8 backdrop-blur-md">
+              <span className="flex h-2 w-2 rounded-full bg-[#D98943] animate-pulse"></span>
+              The Best Loyalty Program is here
             </div>
             
             <h1 className="font-display text-5xl lg:text-7xl font-extrabold tracking-tight leading-[1.05] mb-8">
               Your Brand in Their <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#8776E5] to-[#654FDE]">Digital Wallet.</span><br />
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#D98943] to-[#E8A855]">Digital Wallet.</span><br />
               No App Required.
             </h1>
             
@@ -41,13 +41,13 @@ export default function Hero() {
             <div className="flex flex-col sm:flex-row gap-5 mb-10">
               <Link 
                 href="#contact" 
-                className="uiverse-button inline-flex justify-center items-center gap-2 bg-[#27187D] hover:bg-[#654FDE] text-white px-8 py-4 rounded-full text-lg font-bold transition-all shadow-[0_0_20px_rgba(39,24,125,0.4)] hover:shadow-[0_0_30px_rgba(101,79,222,0.6)] hover:-translate-y-1"
+                className="uiverse-button inline-flex justify-center items-center gap-2 bg-[#D98943] hover:bg-[#B97A38] text-white px-8 py-4 rounded-full text-lg font-bold transition-all shadow-[0_0_20px_rgba(217,137,67,0.4)] hover:shadow-[0_0_30px_rgba(185,122,56,0.6)] hover:-translate-y-1"
               >
                 Start Your 14-Day Free Trial
                 <ArrowRight className="w-5 h-5" />
               </Link>
               <button suppressHydrationWarning className="uiverse-button group inline-flex justify-center items-center gap-2 bg-white/5 hover:bg-white/10 text-white border border-white/10 px-8 py-4 rounded-full text-lg font-bold transition-all backdrop-blur-md">
-                <PlayCircle className="w-5 h-5 text-[#8776E5] group-hover:scale-110 transition-transform" />
+                <PlayCircle className="w-5 h-5 text-[#D98943] group-hover:scale-110 transition-transform" />
                 Watch Demo
               </button>
             </div>
@@ -67,9 +67,9 @@ export default function Hero() {
             className="relative lg:ml-auto w-full max-w-md mx-auto"
           >
             {/* Glossy Backdrop for Depth */}
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[110%] h-[110%] bg-[#8776E5]/10 blur-[100px] -z-10 rounded-full animate-pulse"></div>
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[110%] h-[110%] bg-[#D98943]/10 blur-[100px] -z-10 rounded-full animate-pulse"></div>
             
-            <div className="relative aspect-[1/2] w-full max-w-[340px] mx-auto z-10 p-4 bg-[#0a0613] rounded-[48px] border-[10px] border-[#150d27] shadow-[0_40px_100px_-20px_rgba(0,0,0,0.8)]">
+            <div className="relative aspect-[1/2] w-full max-w-[340px] mx-auto z-10 p-4 bg-[#06101A] rounded-[48px] border-[10px] border-[#0D1929] shadow-[0_40px_100px_-20px_rgba(0,0,0,0.8)]">
               {/* Internal Screen */}
               <div className="h-full w-full bg-[#f8fafc] rounded-[32px] overflow-hidden flex flex-col">
                 {/* Wallet Style Header */}
@@ -79,10 +79,10 @@ export default function Hero() {
                 
                 <div className="flex-1 p-5 overflow-y-auto">
                   {/* The Pass */}
-                  <div className="bg-gradient-to-br from-[#27187D] to-[#654FDE] rounded-2xl p-6 text-white shadow-2xl h-72 relative overflow-hidden transition-all hover:scale-[1.02] cursor-pointer active:scale-95">
+                  <div className="bg-gradient-to-br from-[#D98943] to-[#7A3F0D] rounded-2xl p-6 text-white shadow-2xl h-72 relative overflow-hidden transition-all hover:scale-[1.02] cursor-pointer active:scale-95">
                     <div className="absolute top-0 right-0 w-40 h-40 bg-white/10 rounded-full -mr-16 -mt-16 blur-3xl"></div>
                     <div className="flex justify-between items-start mb-10 relative z-10">
-                      <div className="w-14 h-14 bg-white rounded-full flex items-center justify-center text-[#27187D] font-extrabold text-2xl shadow-inner border shadow-white/20">
+                      <div className="w-14 h-14 bg-white rounded-full flex items-center justify-center text-[#1B3A5C] font-extrabold text-2xl shadow-inner border shadow-white/20">
                         M
                       </div>
                       <span className="text-xs font-bold bg-white/20 backdrop-blur-md px-3 py-1.5 rounded-full uppercase tracking-widest border border-white/20">VIP Member</span>
@@ -117,7 +117,7 @@ export default function Hero() {
                     transition={{ delay: 1.5, duration: 0.6 }}
                     className="mt-8 bg-white/80 backdrop-blur-xl rounded-2xl p-5 shadow-[0_10px_30px_rgba(0,0,0,0.05)] border border-white flex gap-4 items-center"
                   >
-                    <div className="w-11 h-11 bg-[#27187D] rounded-xl flex-shrink-0 flex items-center justify-center text-white shadow-lg shadow-[#27187D]/20">
+                    <div className="w-11 h-11 bg-[#1B3A5C] rounded-xl flex-shrink-0 flex items-center justify-center text-white shadow-lg shadow-[#1B3A5C]/20">
                       <Wallet className="w-5 h-5" />
                     </div>
                     <div className="min-w-0">
@@ -133,7 +133,7 @@ export default function Hero() {
             </div>
             
             {/* Small Floating Elements */}
-            <div className="absolute -top-10 -right-10 w-24 h-24 bg-[#8776E5]/10 rounded-2xl blur-[40px] animate-bounce"></div>
+            <div className="absolute -top-10 -right-10 w-24 h-24 bg-[#D98943]/10 rounded-2xl blur-[40px] animate-bounce"></div>
           </motion.div>
         </div>
       </div>

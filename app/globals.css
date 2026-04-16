@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #27187D;
-  --color-secondary: #F7F8FF;
-  --color-accent: #8776E5;
-  --color-accent-dark: #654FDE;
+  --color-primary: #1B3A5C;
+  --color-secondary: #FAF4EB;
+  --color-accent: #D98943;
+  --color-accent-dark: #B97A38;
   --font-sans: var(--font-sans);
   --font-display: var(--font-display);
 }
@@ -38,15 +38,15 @@
 
 .uiverse-button:hover::before {
   top: -70%;
-  background-image: radial-gradient(circle, #8776E5 20%, transparent 20%),
-    radial-gradient(circle, transparent 20%, #8776E5 20%, transparent 30%),
-    radial-gradient(circle, #8776E5 20%, transparent 20%),
-    radial-gradient(circle, #8776E5 20%, transparent 20%),
-    radial-gradient(circle, transparent 10%, #8776E5 15%, transparent 20%),
-    radial-gradient(circle, #8776E5 20%, transparent 20%),
-    radial-gradient(circle, #8776E5 20%, transparent 20%),
-    radial-gradient(circle, #8776E5 20%, transparent 20%),
-    radial-gradient(circle, #8776E5 20%, transparent 20%);
+  background-image: radial-gradient(circle, #D98943 20%, transparent 20%),
+    radial-gradient(circle, transparent 20%, #D98943 20%, transparent 30%),
+    radial-gradient(circle, #D98943 20%, transparent 20%),
+    radial-gradient(circle, #D98943 20%, transparent 20%),
+    radial-gradient(circle, transparent 10%, #D98943 15%, transparent 20%),
+    radial-gradient(circle, #D98943 20%, transparent 20%),
+    radial-gradient(circle, #D98943 20%, transparent 20%),
+    radial-gradient(circle, #D98943 20%, transparent 20%),
+    radial-gradient(circle, #D98943 20%, transparent 20%);
   background-size: 10% 10%, 20% 20%, 15% 15%, 20% 20%, 18% 18%, 10% 10%, 15% 15%,
     10% 10%, 18% 18%;
   background-position: 50% 120%;
@@ -71,13 +71,13 @@
 
 .uiverse-button:hover::after {
   bottom: -70%;
-  background-image: radial-gradient(circle, #8776E5 20%, transparent 20%),
-    radial-gradient(circle, #8776E5 20%, transparent 20%),
-    radial-gradient(circle, transparent 10%, #8776E5 15%, transparent 20%),
-    radial-gradient(circle, #8776E5 20%, transparent 20%),
-    radial-gradient(circle, #8776E5 20%, transparent 20%),
-    radial-gradient(circle, #8776E5 20%, transparent 20%),
-    radial-gradient(circle, #8776E5 20%, transparent 20%);
+  background-image: radial-gradient(circle, #D98943 20%, transparent 20%),
+    radial-gradient(circle, #D98943 20%, transparent 20%),
+    radial-gradient(circle, transparent 10%, #D98943 15%, transparent 20%),
+    radial-gradient(circle, #D98943 20%, transparent 20%),
+    radial-gradient(circle, #D98943 20%, transparent 20%),
+    radial-gradient(circle, #D98943 20%, transparent 20%),
+    radial-gradient(circle, #D98943 20%, transparent 20%);
   background-size: 15% 15%, 20% 20%, 18% 18%, 20% 20%, 15% 15%, 20% 20%, 18% 18%;
   background-position: 50% 0%;
   animation: greenbottomBubbles 0.6s ease forwards;
@@ -102,23 +102,23 @@
 /* Uiverse Card Effect - Plan Cards */
 .plan {
   border-radius: 24px;
-  box-shadow: 0 30px 30px -25px rgba(39, 24, 125, 0.15);
+  box-shadow: 0 30px 30px -25px rgba(27, 58, 92, 0.15);
   padding: 10px;
   background-color: #fff;
-  color: #111827; /* Dark grayish-black for high contrast body text */
+  color: #111827;
   width: 100%;
 }
 
 .plan strong {
   font-weight: 600;
-  color: #425275;
+  color: #5C3D2E;
 }
 
 .plan .inner {
   align-items: flex-start;
   padding: 20px;
   padding-top: 40px;
-  background-color: #F7F8FF;
+  background-color: #FAF4EB;
   border-radius: 20px;
   position: relative;
   height: 100%;
@@ -130,18 +130,18 @@
   position: absolute;
   top: 0;
   right: 0;
-  background-color: #EBE8FD; /* Light purple */
+  background-color: #F5E6CC;
   border-radius: 99em 0 0 99em;
   display: flex;
   align-items: center;
   padding: 0.625em 0.75em;
   font-size: 1.25rem;
   font-weight: 600;
-  color: #27187D; /* Primary brand purple */
+  color: #1B3A5C;
 }
 
 .plan .pricing small {
-  color: #654FDE;
+  color: #B97A38;
   font-size: 0.75em;
   margin-left: 0.25em;
 }
@@ -149,7 +149,7 @@
 .plan .title {
   font-weight: 700;
   font-size: 1.25rem;
-  color: #27187D; /* Primary brand dark purple */
+  color: #1B3A5C;
 }
 
 .plan .title + * {
@@ -185,7 +185,7 @@
 }
 
 .plan .features .icon {
-  background-color: #8776E5;
+  background-color: #D98943;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -213,7 +213,7 @@
 }
 
 .plan .plan-button {
-  background-color: #27187D;
+  background-color: #1B3A5C;
   border-radius: 6px;
   color: #fff;
   font-weight: 500;
@@ -229,7 +229,7 @@
 }
 
 .plan .plan-button:hover, .plan .plan-button:focus {
-  background-color: #654FDE;
+  background-color: #D98943;
 }
 
 body {
