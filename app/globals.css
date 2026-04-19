@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #1B3A5C;
-  --color-secondary: #FAF4EB;
-  --color-accent: #D98943;
-  --color-accent-dark: #B97A38;
+  --color-primary: #455A76;
+  --color-secondary: #F4F6F9;
+  --color-accent: #F2B006;
+  --color-accent-dark: #D79005;
   --font-sans: var(--font-sans);
   --font-display: var(--font-display);
 }
@@ -38,15 +38,15 @@
 
 .uiverse-button:hover::before {
   top: -70%;
-  background-image: radial-gradient(circle, #D98943 20%, transparent 20%),
-    radial-gradient(circle, transparent 20%, #D98943 20%, transparent 30%),
-    radial-gradient(circle, #D98943 20%, transparent 20%),
-    radial-gradient(circle, #D98943 20%, transparent 20%),
-    radial-gradient(circle, transparent 10%, #D98943 15%, transparent 20%),
-    radial-gradient(circle, #D98943 20%, transparent 20%),
-    radial-gradient(circle, #D98943 20%, transparent 20%),
-    radial-gradient(circle, #D98943 20%, transparent 20%),
-    radial-gradient(circle, #D98943 20%, transparent 20%);
+  background-image: radial-gradient(circle, #F2B006 20%, transparent 20%),
+    radial-gradient(circle, transparent 20%, #F2B006 20%, transparent 30%),
+    radial-gradient(circle, #F2B006 20%, transparent 20%),
+    radial-gradient(circle, #F2B006 20%, transparent 20%),
+    radial-gradient(circle, transparent 10%, #F2B006 15%, transparent 20%),
+    radial-gradient(circle, #F2B006 20%, transparent 20%),
+    radial-gradient(circle, #F2B006 20%, transparent 20%),
+    radial-gradient(circle, #F2B006 20%, transparent 20%),
+    radial-gradient(circle, #F2B006 20%, transparent 20%);
   background-size: 10% 10%, 20% 20%, 15% 15%, 20% 20%, 18% 18%, 10% 10%, 15% 15%,
     10% 10%, 18% 18%;
   background-position: 50% 120%;
@@ -71,13 +71,13 @@
 
 .uiverse-button:hover::after {
   bottom: -70%;
-  background-image: radial-gradient(circle, #D98943 20%, transparent 20%),
-    radial-gradient(circle, #D98943 20%, transparent 20%),
-    radial-gradient(circle, transparent 10%, #D98943 15%, transparent 20%),
-    radial-gradient(circle, #D98943 20%, transparent 20%),
-    radial-gradient(circle, #D98943 20%, transparent 20%),
-    radial-gradient(circle, #D98943 20%, transparent 20%),
-    radial-gradient(circle, #D98943 20%, transparent 20%);
+  background-image: radial-gradient(circle, #F2B006 20%, transparent 20%),
+    radial-gradient(circle, #F2B006 20%, transparent 20%),
+    radial-gradient(circle, transparent 10%, #F2B006 15%, transparent 20%),
+    radial-gradient(circle, #F2B006 20%, transparent 20%),
+    radial-gradient(circle, #F2B006 20%, transparent 20%),
+    radial-gradient(circle, #F2B006 20%, transparent 20%),
+    radial-gradient(circle, #F2B006 20%, transparent 20%);
   background-size: 15% 15%, 20% 20%, 18% 18%, 20% 20%, 15% 15%, 20% 20%, 18% 18%;
   background-position: 50% 0%;
   animation: greenbottomBubbles 0.6s ease forwards;
@@ -111,14 +111,14 @@
 
 .plan strong {
   font-weight: 600;
-  color: #5C3D2E;
+  color: #2C3C55;
 }
 
 .plan .inner {
   align-items: flex-start;
   padding: 20px;
   padding-top: 40px;
-  background-color: #FAF4EB;
+  background-color: #F4F6F9;
   border-radius: 20px;
   position: relative;
   height: 100%;
@@ -130,18 +130,18 @@
   position: absolute;
   top: 0;
   right: 0;
-  background-color: #F5E6CC;
+  background-color: #EAF0FA;
   border-radius: 99em 0 0 99em;
   display: flex;
   align-items: center;
   padding: 0.625em 0.75em;
   font-size: 1.25rem;
   font-weight: 600;
-  color: #1B3A5C;
+  color: #455A76;
 }
 
 .plan .pricing small {
-  color: #B97A38;
+  color: #D79005;
   font-size: 0.75em;
   margin-left: 0.25em;
 }
@@ -149,7 +149,7 @@
 .plan .title {
   font-weight: 700;
   font-size: 1.25rem;
-  color: #1B3A5C;
+  color: #455A76;
 }
 
 .plan .title + * {
@@ -185,7 +185,7 @@
 }
 
 .plan .features .icon {
-  background-color: #D98943;
+  background-color: #F2B006;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -213,7 +213,7 @@
 }
 
 .plan .plan-button {
-  background-color: #1B3A5C;
+  background-color: #455A76;
   border-radius: 6px;
   color: #fff;
   font-weight: 500;
@@ -229,7 +229,7 @@
 }
 
 .plan .plan-button:hover, .plan .plan-button:focus {
-  background-color: #D98943;
+  background-color: #F2B006;
 }
 
 body {

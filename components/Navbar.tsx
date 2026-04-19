@@ -29,7 +29,7 @@ export default function Navbar() {
             <div className="bg-primary text-white p-2 rounded-xl">
               <Wallet className="w-6 h-6" />
             </div>
-            <span className="text-2xl font-bold text-primary tracking-tight">MyLoyalink</span>
+            <span className="text-2xl font-bold text-primary tracking-tight">My<span className="text-accent">Loyal</span>ink</span>
           </div>
 
           {/* Desktop Nav */}
