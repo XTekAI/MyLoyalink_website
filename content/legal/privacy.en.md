@@ -1,30 +1,32 @@
+Effective date: July 26, 2026
+
 This Privacy Policy explains how MyLoyalink ("MyLoyalink," "we," "us," or "our") collects, uses, shares, and protects information in connection with our digital loyalty platform (the "Platform"), and clarifies who is responsible for what.
 
 MyLoyalink serves two kinds of people, and this policy treats them differently:
 
-- Business Owners — companies and individuals who create a MyLoyalink account to run a loyalty program for their own customers (e.g., a coffee shop, salon, or auto shop).
+- **Business Owners** — companies and individuals who create a MyLoyalink account to run a loyalty program for their own customers (e.g., a coffee shop, salon, or auto shop).
 
-- End Customers — the people who enroll in a loyalty program through a Business Owner (e.g., a customer of that coffee shop) and receive a digital stamp card or wallet pass.
+- **End Customers** — the people who enroll in a loyalty program through a Business Owner (e.g., a customer of that coffee shop) and receive a digital stamp card or wallet pass.
 
-If you are an End Customer, please read the section "If You Are an End Customer: Who Is Responsible for Your Data" below first — it explains why the business you're enrolled with, not MyLoyalink, is usually the right first point of contact for your information.
+If you are an End Customer, please read the section **"If You Are an End Customer: Who Is Responsible for Your Data"** below first — it explains why the business you're enrolled with, not MyLoyalink, is usually the right first point of contact for your information.
 
 ## 1. Who We Are
 
-MyLoyalink is operated by Xtek AI LLC, located at United States. You can reach us for any privacy question at info@myloyalink.com.
+MyLoyalink is operated by Xtek AI LLC, located at United States. You can reach us for any privacy question at [info@myloyalink.com](mailto:info@myloyalink.com).
 
 ## 2. If You Are an End Customer: Who Is Responsible for Your Data
 
-When you join a loyalty program through a business using MyLoyalink, that business — not MyLoyalink — decides what information is collected about you, why it's collected, and how long it's kept. MyLoyalink is the technology platform the business uses to run its program: we store the data, generate your wallet pass, and send the notifications the business asks us to send, but we do this on the business's instructions, not our own.
+When you join a loyalty program through a business using MyLoyalink, **that business — not MyLoyalink — decides what information is collected about you, why it's collected, and how long it's kept.** MyLoyalink is the technology platform the business uses to run its program: we store the data, generate your wallet pass, and send the notifications the business asks us to send, but we do this on the business's instructions, not our own.
 
 This means:
 
 - The business you enrolled with is responsible for telling you how they use your data, and for honoring your requests to access, correct, or delete it.
 
-- MyLoyalink does not use your individual name, email, phone number, or birthday for our own marketing, our own advertising, or to build a profile of you. The only way we look at loyalty-program data across businesses is in combined, anonymized form — for example, "the average customer earns 4 stamps a month" — never tied back to you by name.
+- MyLoyalink does not use your individual name, email, phone number, or birthday for our own marketing, our own advertising, or to build a profile of you. The only way we look at loyalty-program data across businesses is in **combined, anonymized form** — for example, "the average customer earns 4 stamps a month" — never tied back to you by name.
 
 - MyLoyalink does not sell your personal information, to anyone, ever.
 
-To access, correct, or delete your information, please contact the business you're enrolled with first — they have direct visibility into your account and control your data. If you've contacted the business and haven't received a response within 30 days, or the business is no longer operating, you may contact us directly at info@myloyalink.com and we will process your request on the business's behalf, consistent with our data processing agreement with them.
+**To access, correct, or delete your information, please contact the business you're enrolled with first** — they have direct visibility into your account and control your data. If you've contacted the business and haven't received a response within 30 days, or the business is no longer operating, you may contact us directly at [info@myloyalink.com](mailto:info@myloyalink.com) and we will process your request on the business's behalf, consistent with our data processing agreement with them.
 
 ## 3. If You Are a Business Owner: How This Applies to You
 
@@ -36,7 +38,7 @@ As a Business Owner, you are the party responsible for the personal information 
 
 - MyLoyalink processes your customers' data only according to your instructions and the terms of our Data Processing Addendum, which is part of your agreement with us.
 
-- Your own account information (your name, email, business details, and payment information) is handled by MyLoyalink as our own responsibility — for that data, we are the ones who decide how it's used, as described in Section 5 below.
+- Your own account information (your name, email, business details, and payment information) is handled by MyLoyalink as **our own responsibility** — for that data, we are the ones who decide how it's used, as described in Section 5 below.
 
 ## 4. Information We Collect
 
@@ -62,7 +64,7 @@ From anyone using the Platform:
 
 - Location data, only if you've explicitly enabled it (for example, for location-based notifications)
 
-- Cookies and similar technologies — see our Cookie Policy for details
+- Cookies and similar technologies — see our [Cookie Policy](/en/cookie-policy) for details
 
 ## 5. How We Use Information
 
@@ -88,25 +90,25 @@ Information we use only on a Business Owner's instructions (End Customer loyalty
 
 - To give the Business Owner access to their own customers' data through their dashboard
 
-We do not use individual End Customer data for MyLoyalink's own marketing, advertising, or profiling, and we do not sell personal information.
+We do **not** use individual End Customer data for MyLoyalink's own marketing, advertising, or profiling, and we do **not** sell personal information.
 
 ## 6. How We Share Information
 
 We share information only as needed to run the Platform:
 
-- Apple Wallet and Google Wallet, to generate and update your digital pass
+- **Apple Wallet and Google Wallet**, to generate and update your digital pass
 
-- Payment processors, to handle billing for Business Owner accounts
+- **Payment processors**, to handle billing for Business Owner accounts
 
-- Hosting and infrastructure providers, to store and secure data
+- **Hosting and infrastructure providers**, to store and secure data
 
-- Analytics providers, using aggregated or pseudonymized data where possible
+- **Analytics providers**, using aggregated or pseudonymized data where possible
 
-- The Business Owner, who can see their own customers' data through their dashboard
+- **The Business Owner**, who can see their own customers' data through their dashboard
 
-- Law enforcement or regulators, only where required by law
+- **Law enforcement or regulators**, only where required by law
 
-A current list of the third-party service providers (sub-processors) we use is available on request at info@myloyalink.com.
+A current list of the third-party service providers (sub-processors) we use is available on request at [info@myloyalink.com](mailto:info@myloyalink.com).
 
 We do not sell personal information to third parties, and we do not share End Customer data across unrelated businesses.
 
@@ -116,9 +118,9 @@ MyLoyalink is based in the United States. If you are located outside that countr
 
 ## 8. Data Retention
 
-- Business Owner account data is retained for as long as your account is active, and for a reasonable period afterward to comply with legal, accounting, or dispute-resolution obligations.
+- **Business Owner account data** is retained for as long as your account is active, and for a reasonable period afterward to comply with legal, accounting, or dispute-resolution obligations.
 
-- End Customer loyalty data is retained according to the Business Owner's instructions and settings, typically for as long as the loyalty program relationship is active, and is deleted upon the business's request, account closure, or as required by our data processing agreement with the business.
+- **End Customer loyalty data** is retained according to the Business Owner's instructions and settings, typically for as long as the loyalty program relationship is active, and is deleted upon the business's request, account closure, or as required by our data processing agreement with the business.
 
 ## 9. Your Privacy Rights
 
@@ -138,13 +140,13 @@ Depending on where you live, you may have rights to:
 
 - Not be discriminated against for exercising these rights
 
-To exercise these rights: End Customers should contact the relevant business first, per Section 2 above. Business Owners, and End Customers whose business is unresponsive, should contact info@myloyalink.com. We will respond within the timeframe required by applicable law.
+**To exercise these rights:** End Customers should contact the relevant business first, per Section 2 above. Business Owners, and End Customers whose business is unresponsive, should contact [info@myloyalink.com](mailto:info@myloyalink.com). We will respond within the timeframe required by applicable law.
 
 If you are in the European Economic Area, the United Kingdom, or a similar jurisdiction, you also have the right to lodge a complaint with your local data protection authority.
 
 ## 10. Children's Privacy
 
-MyLoyalink is not directed at children, and Business Owners must be at least 18 years old to create an account. We do not knowingly collect personal information from children through the Platform. If you believe a child's information has been collected, please contact info@myloyalink.com.
+MyLoyalink is not directed at children, and Business Owners must be at least 18 years old to create an account. We do not knowingly collect personal information from children through the Platform. If you believe a child's information has been collected, please contact [info@myloyalink.com](mailto:info@myloyalink.com).
 
 ## 11. Data Security
 
@@ -156,4 +158,4 @@ We may update this Privacy Policy from time to time. We'll notify users of signi
 
 ## 13. Contact Us
 
-For any privacy question, or to exercise your rights as described above, contact us at info@myloyalink.com.
+For any privacy question, or to exercise your rights as described above, contact us at [info@myloyalink.com](mailto:info@myloyalink.com).

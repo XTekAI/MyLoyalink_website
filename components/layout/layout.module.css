@@ -19,14 +19,19 @@
 .burger span:first-child { top: 18px; } .burger span:last-child { top: 26px; }
 .burgerOpen span:first-child { top: 22px; transform: rotate(45deg); }
 .burgerOpen span:last-child { top: 22px; transform: rotate(-45deg); }
-.sheet { position: fixed; inset: 0; z-index: -1; padding: 110px 28px 40px; display: flex; flex-direction: column; gap: 6px;
-  background: rgba(12, 18, 29, .96); backdrop-filter: blur(20px); opacity: 0; pointer-events: none; transition: opacity .45s var(--ease); }
+.sheet { position: fixed; inset: 0; z-index: 90; margin: 0; width: 100%; max-width: none; height: 100dvh; max-height: none; border: 0; padding: 28px clamp(24px, 6vw, 60px) 40px; overflow-y: auto;
+  color: #fff; background: rgba(12, 18, 29, .98); opacity: 0; pointer-events: none; transition: opacity .45s var(--ease); }
+.sheet::backdrop { background: rgba(12, 18, 29, .7); }
+.sheet nav { display: flex; flex-direction: column; gap: 6px; max-width: 640px; margin: 40px auto 0; }
+.sheetTop { display: flex; align-items: center; justify-content: space-between; }
+.menuClose { width: 46px; height: 46px; flex: none; border: 0; border-radius: 50%; background: var(--color-gold); color: var(--color-navy); font-size: 32px; cursor: pointer; }
 .sheetOpen { opacity: 1; pointer-events: auto; }
-.sheet a { font: 400 34px var(--font-display); padding: 10px 0; transform: translateY(28px); opacity: 0; transition: transform .6s var(--ease), opacity .6s var(--ease); }
-.sheetOpen a { transform: none; opacity: 1; }
+.sheet nav a { font: 400 clamp(26px, 5vw, 34px) var(--font-display); padding: 10px 0; transform: translateY(28px); opacity: 0; transition: transform .6s var(--ease), opacity .6s var(--ease); }
+.sheetOpen nav a { transform: none; opacity: 1; }
+.sheet nav a[aria-current="page"] { color: var(--color-gold); }
 .sheet .sheetCta { margin-top: 18px; font: 700 18px var(--font-body); background: var(--color-gold); color: var(--color-navy); border-radius: 999px; text-align: center; padding: 18px; }
 
-@media (max-width: 1020px) { .links, .login { display: none; } }
+@media (max-width: 1020px) { .links, .login { display: none; } .burger { display: block; } }
 @media (max-width: 760px) {
   .burger { display: block; }
   .cta { display: none !important; }

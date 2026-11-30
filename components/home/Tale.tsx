@@ -17,7 +17,7 @@ export function Tale({locale}: {locale: Locale}) {
   useEffect(() => {
     const io = new IntersectionObserver(
       (es) => es.forEach((e) => e.isIntersecting && setActive(Number((e.target as HTMLElement).dataset.k))),
-      {rootMargin: '-50% 0px -50% 0px'},
+      {rootMargin: '-45% 0px -45% 0px'},
     );
     markers.current.forEach((m) => m && io.observe(m));
     return () => io.disconnect();
@@ -48,7 +48,7 @@ export function Tale({locale}: {locale: Locale}) {
 
   return (
     <section className={s.tale} aria-labelledby="tale-title">
-      {chapters.map((_, k) => <span key={k} ref={(el) => { markers.current[k] = el; }} data-k={k} className={s.mark} style={{top: `${k * 100}vh`}} />)}
+      {chapters.map((_, k) => <span key={k} ref={(el) => { markers.current[k] = el; }} data-k={k} className={s.mark} style={{top: `${k * 100}svh`}} />)}
       <div className={s.stage}>
         <div className={`wrap ${s.grid}`}>
           <div className={s.textCol}>

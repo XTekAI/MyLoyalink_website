@@ -1,14 +1,16 @@
+Effective date: July 26, 2026
+
 Cookies are small text files stored on your device when you visit a website. They help us recognize your browser, remember your preferences, and understand how you interact with the Platform. This policy applies to MyLoyalink's website and dashboard; it does not cover Apple Wallet or Google Wallet, which have their own privacy practices.
 
 ## 1. Types of Cookies We Use
 
-- Essential cookies — required for the Platform to function correctly (e.g., keeping you logged in). These cannot be disabled.
+- **Essential cookies** — required for the Platform to function correctly (e.g., keeping you logged in). These cannot be disabled.
 
-- Analytics cookies — help us understand traffic, feature usage, and general user behavior, in aggregate.
+- **Analytics cookies** — help us understand traffic, feature usage, and general user behavior, in aggregate.
 
-- Preference cookies — remember your settings and language preferences.
+- **Preference cookies** — remember your settings and language preferences.
 
-- Marketing cookies — used to deliver relevant promotions. These are only set with your explicit consent, and you can withdraw that consent at any time.
+- **Marketing cookies** — used to deliver relevant promotions. These are only set with your explicit consent, and you can withdraw that consent at any time.
 
 ## 2. Your Consent
 
@@ -24,4 +26,4 @@ You can control and manage cookies through your browser settings or our cookie p
 
 ## 5. Updates to This Policy
 
-We may update this Cookie Policy as our technology or legal requirements change. We encourage you to review it periodically. For questions, contact us at info@myloyalink.com.
+We may update this Cookie Policy as our technology or legal requirements change. We encourage you to review it periodically. For questions, contact us at [info@myloyalink.com](mailto:info@myloyalink.com).

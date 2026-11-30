@@ -1,12 +1,14 @@
+Efectiva a partir de: 26 de julio de 2026
+
 Al acceder o usar MyLoyalink (la “Plataforma”), aceptas quedar sujeto a estos Términos de Servicio (“Términos”). Si no estás de acuerdo, te pedimos que no utilices la Plataforma.
 
 ## 1. Definiciones
 
-- "Empresa", "Propietario de Empresa" o "tú" (cuando se usa en las Secciones 3–4): una empresa o persona que registra una cuenta en MyLoyalink para gestionar un programa de lealtad.
+- **"Empresa", "Propietario de Empresa" o "tú"** (cuando se usa en las Secciones 3–4): una empresa o persona que registra una cuenta en MyLoyalink para gestionar un programa de lealtad.
 
-- "Cliente Final": una persona que se inscribe en el programa de lealtad de una Empresa a través de MyLoyalink, generalmente mediante Apple Wallet o Google Wallet.
+- **"Cliente Final"**: una persona que se inscribe en el programa de lealtad de una Empresa a través de MyLoyalink, generalmente mediante Apple Wallet o Google Wallet.
 
-- "Plataforma": el sitio web de MyLoyalink, el panel de control, la tecnología de pases de billetera digital y los servicios relacionados.
+- **"Plataforma"**: el sitio web de MyLoyalink, el panel de control, la tecnología de pases de billetera digital y los servicios relacionados.
 
 ## 2. Quién puede usar MyLoyalink
 
@@ -14,7 +16,7 @@ MyLoyalink está disponible para Propietarios de Empresa que registren una cuent
 
 ## 3. Responsabilidades del Propietario de Empresa
 
-Como Propietario de Empresa, eres la parte responsable de la información personal de tus Clientes Finales, y te comprometes a:
+Como Propietario de Empresa, **eres la parte responsable de la información personal de tus Clientes Finales**, y te comprometes a:
 
 - Proporcionar información empresarial precisa durante el registro
 
@@ -66,4 +68,4 @@ Podemos actualizar estos Términos de vez en cuando. Notificaremos a los usuario
 
 ## 10. Contacto
 
-Para preguntas sobre estos Términos, contáctanos en info@myloyalink.com.
+Para preguntas sobre estos Términos, contáctanos en [info@myloyalink.com](mailto:info@myloyalink.com).

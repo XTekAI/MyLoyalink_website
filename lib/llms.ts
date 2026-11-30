@@ -23,13 +23,17 @@ export function buildLlms(full: boolean): string {
   }
   L.push('', '## Industries', '');
   for (const i of industries) {
-    L.push(`- [${i.name.en}](${SITE}${pathFor('en', 'industry', i.id)}) / [${i.name.es}](${SITE}${pathFor('es', 'industry', i.id)}): ${i.description.en}`);
+    L.push(`- [${i.name.en} (EN)](${SITE}${pathFor('en', 'industry', i.id)}): ${i.description.en}`);
     if (full) L.push(`  ${i.intro.en}`, ...i.faqs.en.map((f) => `  Q: ${f.q} A: ${f.a}`));
+    L.push(`- [${i.name.es} (ES)](${SITE}${pathFor('es', 'industry', i.id)}): ${i.description.es}`);
+    if (full) L.push(`  ${i.intro.es}`, ...i.faqs.es.map((f) => `  P: ${f.q} R: ${f.a}`));
   }
   L.push('', '## Features', '');
   for (const f of features) {
-    L.push(`- [${f.name.en}](${SITE}${pathFor('en', 'feature', f.id)}) / [${f.name.es}](${SITE}${pathFor('es', 'feature', f.id)}): ${f.description.en}`);
+    L.push(`- [${f.name.en} (EN)](${SITE}${pathFor('en', 'feature', f.id)}): ${f.description.en}`);
     if (full) L.push(...f.bullets.en.map((b) => `  - ${b}`), ...f.faqs.en.map((q) => `  Q: ${q.q} A: ${q.a}`));
+    L.push(`- [${f.name.es} (ES)](${SITE}${pathFor('es', 'feature', f.id)}): ${f.description.es}`);
+    if (full) L.push(...f.bullets.es.map((b) => `  - ${b}`), ...f.faqs.es.map((q) => `  P: ${q.q} R: ${q.a}`));
   }
   if (full) {
     L.push('', '## FAQ', '');

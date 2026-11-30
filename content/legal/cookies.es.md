@@ -1,14 +1,16 @@
+Efectiva a partir de: 26 de julio de 2026
+
 Las cookies son pequeños archivos de texto que se almacenan en tu dispositivo cuando visitas un sitio web. Nos ayudan a reconocer tu navegador, recordar tus preferencias y entender cómo interactúas con la Plataforma. Esta política aplica al sitio web y panel de MyLoyalink; no cubre Apple Wallet ni Google Wallet, que tienen sus propias prácticas de privacidad.
 
 ## 1. Tipos de cookies que usamos
 
-- Cookies esenciales: necesarias para el correcto funcionamiento de la Plataforma (p. ej., para mantener tu sesión iniciada). No pueden desactivarse.
+- **Cookies esenciales**: necesarias para el correcto funcionamiento de la Plataforma (p. ej., para mantener tu sesión iniciada). No pueden desactivarse.
 
-- Cookies analíticas: nos ayudan a entender el tráfico, el uso de funcionalidades y el comportamiento general de los usuarios, de forma agregada.
+- **Cookies analíticas**: nos ayudan a entender el tráfico, el uso de funcionalidades y el comportamiento general de los usuarios, de forma agregada.
 
-- Cookies de preferencias: recuerdan tu configuración y preferencias de idioma.
+- **Cookies de preferencias**: recuerdan tu configuración y preferencias de idioma.
 
-- Cookies de marketing: se usan para mostrarte promociones relevantes. Solo se activan con tu consentimiento explícito, y puedes retirarlo en cualquier momento.
+- **Cookies de marketing**: se usan para mostrarte promociones relevantes. Solo se activan con tu consentimiento explícito, y puedes retirarlo en cualquier momento.
 
 ## 2. Tu consentimiento
 
@@ -24,4 +26,4 @@ Puedes controlar y gestionar las cookies a través de la configuración de tu na
 
 ## 5. Actualizaciones a esta Política
 
-Podemos actualizar esta Política de Cookies a medida que cambien nuestra tecnología o requisitos legales. Te recomendamos revisarla periódicamente. Para consultas, contáctanos en info@myloyalink.com.
+Podemos actualizar esta Política de Cookies a medida que cambien nuestra tecnología o requisitos legales. Te recomendamos revisarla periódicamente. Para consultas, contáctanos en [info@myloyalink.com](mailto:info@myloyalink.com).

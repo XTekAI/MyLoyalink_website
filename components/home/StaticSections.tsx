@@ -62,6 +62,7 @@ export function GeoPush({locale}: {locale: Locale}) {
 export function Pricing({locale, headingLevel = 2}: {locale: Locale; headingLevel?: 1 | 2}) {
   const t = ui[locale];
   const H = `h${headingLevel}` as 'h2';
+  const PlanHeading = headingLevel === 1 ? 'h2' : 'h3';
   return (
     <section className={s.pricing} id="pricing">
       <div className="wrap">
@@ -71,7 +72,7 @@ export function Pricing({locale, headingLevel = 2}: {locale: Locale; headingLeve
           {plans.map((p) => (
             <div key={p.id} data-plan className={`${s.plan} ${p.popular ? s.pop : ''}`}>
               {p.popular && <span className={s.popTag}>{t.popular}</span>}
-              <h3>{p.name}</h3>
+              <PlanHeading>{p.name}</PlanHeading>
               <div className={s.price}>{p.price.replace('.00', '')}<small>{t.perMonth}</small></div>
               <ul>{p.bullets.map((b) => <li key={b}>{b}</li>)}</ul>
               <Button href={signupHref(p.id)} variant={p.popular ? 'navy' : 'gold'} arrow className={s.planBtn}>{t.getStarted}</Button>

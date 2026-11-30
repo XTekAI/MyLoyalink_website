@@ -1,12 +1,14 @@
+Effective date: July 26, 2026
+
 By accessing or using MyLoyalink (the “Platform”), you agree to be bound by these Terms of Service (“Terms”). If you do not agree, please do not use the Platform.
 
 ## 1. Definitions
 
-- "Business," "Business Owner," or "you" (when used in Sections 3–4) — a company or individual who registers a MyLoyalink account to run a loyalty program.
+- **"Business," "Business Owner," or "you"** (when used in Sections 3–4) — a company or individual who registers a MyLoyalink account to run a loyalty program.
 
-- "End Customer" — an individual who enrolls in a Business’s loyalty program through MyLoyalink, typically via Apple Wallet or Google Wallet.
+- **"End Customer"** — an individual who enrolls in a Business’s loyalty program through MyLoyalink, typically via Apple Wallet or Google Wallet.
 
-- "Platform" — the MyLoyalink website, dashboard, wallet pass technology, and related services.
+- **"Platform"** — the MyLoyalink website, dashboard, wallet pass technology, and related services.
 
 ## 2. Who Can Use MyLoyalink
 
@@ -14,7 +16,7 @@ MyLoyalink is available to Business Owners who register an account and to End Cu
 
 ## 3. Business Owner Responsibilities
 
-As a Business Owner, you are the party responsible for your End Customers’ personal information, and you agree to:
+As a Business Owner, **you are the party responsible for your End Customers’ personal information**, and you agree to:
 
 - Provide accurate business information during registration
 
@@ -66,4 +68,4 @@ We may update these Terms from time to time. We will notify users of significant
 
 ## 10. Contact
 
-For questions about these Terms, contact us at info@myloyalink.com.
+For questions about these Terms, contact us at [info@myloyalink.com](mailto:info@myloyalink.com).

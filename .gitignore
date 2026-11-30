@@ -8,3 +8,5 @@ coverage/
 .superpowers/
 test-results/
 playwright-report/
+output/
+.cache/

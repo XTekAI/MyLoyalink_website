@@ -43,7 +43,7 @@ export function IndustrySwitcher({locale}: {locale: Locale}) {
         <div className={s.shell}>
           <div className={s.core}>
             <div key={`p${tick}`} className={`${s.passWrap} ${s.swap}`}>
-              <PassCard business={ind.demo.business} colors={ind.demo.colors} stampsOn={ind.demo.stampsOn} rewardLabel={t.nextReward} reward={ind.setup[locale].reward} stampsLabel={t.stamps} className={s.pass} />
+              <PassCard business={ind.demo.business} colors={ind.demo.colors} stampsOn={ind.demo.stampsOn} total={ind.setup[locale].stamps} rewardLabel={t.nextReward} reward={ind.setup[locale].reward} stampsLabel={t.stamps} className={s.pass} />
               <img loading="lazy" decoding="async" className={s.owner} src={`/cartoon/${ind.demo.owner}-saluda.svg`} alt="" width={190} height={285} />
             </div>
             <div key={`t${tick}`} className={`${s.text} ${s.swap}`}>

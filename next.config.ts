@@ -5,7 +5,7 @@ const nextConfig: NextConfig = {
   typescript: {ignoreBuildErrors: false},
   transpilePackages: ['motion'],
   // Inline CSS in <head>: removes the render-blocking stylesheet request (LCP is the hero H1).
-  experimental: {inlineCss: true},
+  experimental: {inlineCss: true, globalNotFound: true},
   async redirects() {
     // Old production URLs that changed slug.
     return [{source: '/es/about', destination: '/es/nosotros', permanent: true}];

@@ -2,7 +2,8 @@ import {readFileSync} from 'node:fs';
 import path from 'node:path';
 import type {Locale} from '@/lib/i18n';
 import {pathFor, type PageKey} from '@/lib/routes';
-import {Markdown} from '@/lib/md';
+import {Markdown, markdownHeadings} from '@/lib/md';
+import Link from 'next/link';
 import {ui} from '@/content/ui';
 import {homeFaq, sectionPages} from '@/content/pages';
 import {features} from '@/content/features';
@@ -59,11 +60,39 @@ function readMd(name: string, locale: Locale) {
 
 export function ProsePage({locale, pageKey, file, art}: {locale: Locale; pageKey: 'about' | 'privacy' | 'terms' | 'cookies'; file: string; art?: React.ReactNode}) {
   const p = sectionPages[pageKey];
+  const source = readMd(file, locale);
+  if (pageKey !== 'about') {
+    const headings = markdownHeadings(source);
+    const contents = <ul>{headings.map(h => <li key={h.id}><a href={`#${h.id}`}>{h.text}</a></li>)}</ul>;
+    return (
+      <section className={s.legalPage}>
+        <header className={s.legalHeader}>
+          <nav className={s.legalCrumbs} aria-label={locale === 'es' ? 'Ruta de navegación' : 'Breadcrumb'}>
+            <Link href={pathFor(locale, 'home')}>{locale === 'es' ? 'Inicio' : 'Home'}</Link><span aria-hidden="true">/</span><span>{locale === 'es' ? 'Legal' : 'Legal'}</span>
+          </nav>
+          <span className={s.legalKicker}>{locale === 'es' ? 'Información legal' : 'Legal information'}</span>
+          <h1>{p.h1[locale]}</h1>
+        </header>
+        <div className={s.legalGrid}>
+          <aside className={s.legalToc}>
+            <nav aria-label={locale === 'es' ? 'En esta página' : 'On this page'}><h2>{locale === 'es' ? 'En esta página' : 'On this page'}</h2>{contents}</nav>
+            <div className={s.legalRelated}>
+              {(['privacy', 'terms', 'cookies'] as const).filter(key => key !== pageKey).map(key => <Link key={key} href={pathFor(locale, key)}>{sectionPages[key].h1[locale]}</Link>)}
+            </div>
+          </aside>
+          <div>
+            <details className={s.legalMobileToc}><summary>{locale === 'es' ? 'En esta página' : 'On this page'}</summary><nav>{contents}</nav></details>
+            <article className={s.prose}><Markdown source={source} /></article>
+          </div>
+        </div>
+      </section>
+    );
+  }
   return (
     <>
       <PageHero h1={p.h1[locale]} intro={p.intro[locale]} crumbs={crumbsFor(locale, pageKey)} art={art} />
       <section className={s.paper}>
-        <article className={s.prose}><Markdown source={readMd(file, locale)} /></article>
+        <article className={s.prose}><Markdown source={source} /></article>
       </section>
       {pageKey === 'about' && <FinalCta locale={locale} />}
     </>

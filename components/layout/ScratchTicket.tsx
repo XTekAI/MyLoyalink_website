@@ -11,6 +11,8 @@ export function ScratchTicket({locale}: {locale: Locale}) {
   const t = ui[locale];
   const [open, setOpen] = useState(false);
   const [won, setWon] = useState(false);
+  const [mobile, setMobile] = useState(false);
+  const ticket = useRef<HTMLDivElement>(null);
   const cv = useRef<HTMLCanvasElement>(null);
   const down = useRef(false);
 
@@ -18,14 +20,53 @@ export function ScratchTicket({locale}: {locale: Locale}) {
     let seen = false;
     try { seen = sessionStorage.getItem(KEY) === '1'; } catch {}
     if (seen) return;
-    const id = setTimeout(() => setOpen(true), 9000);
+    let id: ReturnType<typeof setTimeout>;
+    const show = () => {
+      if (document.querySelector('dialog[open]')) { id = setTimeout(show, 1000); return; }
+      setMobile(window.matchMedia('(max-width: 640px)').matches);
+      setOpen(true);
+    };
+    id = setTimeout(show, 9000);
     return () => clearTimeout(id);
+  }, []);
+
+  useEffect(() => {
+    const media = window.matchMedia('(max-width: 640px)');
+    const update = () => setMobile(media.matches);
+    media.addEventListener('change', update);
+    return () => media.removeEventListener('change', update);
   }, []);
 
   const close = useCallback(() => {
     setOpen(false);
     try { sessionStorage.setItem(KEY, '1'); } catch {}
   }, []);
+
+  useEffect(() => {
+    if (!open || !mobile) return;
+    const previousFocus = document.activeElement as HTMLElement | null;
+    const previousOverflow = document.body.style.overflow;
+    const background = Array.from(document.querySelectorAll<HTMLElement>('body > header, body > main, body > footer, body > .skip'));
+    const previousInert = background.map((el) => el.inert);
+    background.forEach((el) => { el.inert = true; });
+    document.body.style.overflow = 'hidden';
+    ticket.current?.querySelector<HTMLButtonElement>('button')?.focus({preventScroll: true});
+    const trap = (e: KeyboardEvent) => {
+      if (e.key !== 'Tab') return;
+      const controls = ticket.current?.querySelectorAll<HTMLElement>('button, a[href], canvas[tabindex="0"]');
+      if (!controls?.length) return;
+      const first = controls[0], last = controls[controls.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    };
+    document.addEventListener('keydown', trap);
+    return () => {
+      document.removeEventListener('keydown', trap);
+      background.forEach((el, i) => { el.inert = previousInert[i]; });
+      document.body.style.overflow = previousOverflow;
+      previousFocus?.focus({preventScroll: true});
+    };
+  }, [open, mobile]);
 
   useEffect(() => {
     if (!open) return;
@@ -61,14 +102,14 @@ export function ScratchTicket({locale}: {locale: Locale}) {
   return (
     <>
       <div className={s.backdrop} onClick={close} aria-hidden="true" />
-      <div className={`${s.scratch} ${won ? s.won : ''}`} role="dialog" aria-modal="true" aria-labelledby="sk-title">
+      <div ref={ticket} className={`${s.scratch} ${won ? s.won : ''}`} role={mobile ? 'dialog' : 'complementary'} aria-modal={mobile ? true : undefined} aria-labelledby="sk-title">
         <img loading="lazy" decoding="async" className={s.lumi} src="/cartoon/lumi-cabeza.svg" alt="" width={150} height={140} />
         <button className={s.x} onClick={close} aria-label={t.close}>×</button>
         <div className={s.kicker}>{t.skK}</div>
         <h2 id="sk-title" className={s.skH}>{t.skH}</h2>
         <div className={s.ticket}>
           <div><b>{t.skV}</b><small>{t.skV2}</small></div>
-          <canvas ref={cv} aria-label={t.skHint} onPointerDown={(e) => { down.current = true; e.currentTarget.setPointerCapture(e.pointerId); scratch(e); }} onPointerMove={scratch} onPointerUp={() => (down.current = false)} onClick={() => setWon(true)} />
+          <canvas ref={cv} role="button" tabIndex={won ? -1 : 0} aria-label={t.skHint} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setWon(true); } }} onPointerDown={(e) => { down.current = true; e.currentTarget.setPointerCapture(e.pointerId); scratch(e); }} onPointerMove={scratch} onPointerUp={() => (down.current = false)} onPointerCancel={() => (down.current = false)} onClick={() => setWon(true)} />
         </div>
         <div className={s.hint}>{t.skHint}</div>
         <p className={s.skP}>{t.skP}</p>

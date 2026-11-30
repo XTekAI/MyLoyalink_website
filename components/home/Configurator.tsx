@@ -46,7 +46,7 @@ export function Configurator({locale}: {locale: Locale}) {
         <div className={s.configPhone}>
           <Phone>
             <StatusBar /><WalletTitle />
-            <PassCard business={name || t.cfDefault} colors={COLORS[col]} stampsOn={6} rewardLabel={t.nextReward} reward={i.setup[locale].reward} stampsLabel={t.stamps} />
+            <PassCard business={name || t.cfDefault} colors={COLORS[col]} stampsOn={i.demo.stampsOn} total={i.setup[locale].stamps} rewardLabel={t.nextReward} reward={i.setup[locale].reward} stampsLabel={t.stamps} />
           </Phone>
         </div>
       </div>

@@ -30,7 +30,7 @@ export function IndustryPage({locale, id}: {locale: Locale; id: IndustryId}) {
         art={
           <div className={s.indArt}>
             <img fetchPriority="high" className={s.storefront} src={`/cartoon/negocio-${ind.demo.storefront}.svg`} alt="" width={420} height={420} />
-            <PassCard className={s.heroPass} business={ind.demo.business} colors={ind.demo.colors} stampsOn={ind.demo.stampsOn} rewardLabel={t.nextReward} reward={setup.reward} stampsLabel={t.stamps} />
+            <PassCard className={s.heroPass} business={ind.demo.business} colors={ind.demo.colors} stampsOn={ind.demo.stampsOn} total={setup.stamps} rewardLabel={t.nextReward} reward={setup.reward} stampsLabel={t.stamps} />
           </div>
         }>
         <div className={s.ctaRow}>
