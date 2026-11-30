@@ -82,7 +82,7 @@ La investigación es cualitativa. Las frases de búsqueda son propuestas editori
 
 ## Puntos para integrar en producción
 
-- Confirmar el flujo real de registro y la selección de plan. Los CTA apuntan a `https://app.myloyalink.com/register`, con `?plan=<uuid>` para cada plan. El formulario de registro y el dashboard pertenecen a la aplicación externa.
+- Los CTA apuntan a `https://app.myloyalink.com/sign-up` y el login a `https://app.myloyalink.com/sign-in?redirectUrl=/`, según las rutas confirmadas por el equipo. Los CTA de planes conservan `?plan=<uuid>`; falta verificar que la aplicación externa use ese parámetro para seleccionar el plan. El formulario de registro y el dashboard pertenecen a la aplicación externa.
 - El editor de anuncios y el configurador son demostraciones de la landing; no envían notificaciones ni guardan programas reales.
 - Revisar con el equipo la implementación de las preferencias de cookies mencionadas en la política publicada.
 - Confirmar despliegue, dominio y redirecciones desde las URLs actuales. Los canonical y sitemap apuntan a `https://www.myloyalink.com`.

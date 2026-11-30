@@ -3,7 +3,7 @@
   border-radius: 999px; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 10px 0 20px;
   background: rgba(18, 27, 40, .78); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid var(--line); }
 .logo img { height: 36px; width: auto; display: block; }
-.links { display: flex; gap: 28px; font-weight: 700; font-size: 15px; color: #C9D2DF; }
+.links { display: flex; gap: 20px; font-weight: 700; font-size: 15px; color: #C9D2DF; white-space: nowrap; }
 .links a { position: relative; transition: color .25s; }
 .links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 2px; background: var(--color-gold); transform: scaleX(0); transform-origin: left; transition: transform .4s var(--ease); }
 .links a:hover { color: #fff; }
@@ -31,7 +31,7 @@
 .sheet nav a[aria-current="page"] { color: var(--color-gold); }
 .sheet .sheetCta { margin-top: 18px; font: 700 18px var(--font-body); background: var(--color-gold); color: var(--color-navy); border-radius: 999px; text-align: center; padding: 18px; }
 
-@media (max-width: 1020px) { .links, .login { display: none; } .burger { display: block; } }
+@media (max-width: 1200px) { .links, .login { display: none; } .burger { display: block; } }
 @media (max-width: 760px) {
   .burger { display: block; }
   .cta { display: none !important; }

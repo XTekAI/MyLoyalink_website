@@ -21,7 +21,7 @@ export function NavClient({locale, links, login, cta}: {locale: Locale; links: L
     const previousTrigger = trigger.current;
     document.body.style.overflow = 'hidden';
     dialog.current?.showModal();
-    const desktop = window.matchMedia('(min-width: 1021px)');
+    const desktop = window.matchMedia('(min-width: 1201px)');
     const onResize = () => { if (desktop.matches) setOpen(false); };
     desktop.addEventListener('change', onResize);
     return () => {

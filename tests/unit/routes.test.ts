@@ -1,7 +1,7 @@
 import {describe, expect, test} from 'vitest';
 import {locales} from '@/lib/i18n';
 import {pathFor, resolve, alternatesFor, allPages, switchLocalePath} from '@/lib/routes';
-import {signupHref, SIGNUP_BASE} from '@/lib/links';
+import {signupHref, SIGNUP_BASE, LOGIN_URL} from '@/lib/links';
 
 describe('pathFor', () => {
   test('home and sections', () => {
@@ -62,6 +62,7 @@ test('switchLocalePath maps a deep page to its counterpart', () => {
 });
 
 test('signupHref', () => {
-  expect(signupHref()).toBe(`${SIGNUP_BASE}/register`);
-  expect(signupHref('abc')).toBe(`${SIGNUP_BASE}/register?plan=abc`);
+  expect(signupHref()).toBe(`${SIGNUP_BASE}/sign-up`);
+  expect(signupHref('abc')).toBe(`${SIGNUP_BASE}/sign-up?plan=abc`);
+  expect(LOGIN_URL).toBe('https://app.myloyalink.com/sign-in?redirectUrl=/');
 });

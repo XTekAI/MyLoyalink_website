@@ -1,4 +1,5 @@
 import {SITE} from './seo';
+import {LOGIN_URL} from './links';
 import {pathFor} from './routes';
 import {plans} from '@/content/plans';
 import {industries} from '@/content/industries';
@@ -41,6 +42,6 @@ export function buildLlms(full: boolean): string {
     L.push('', '## Preguntas frecuentes (Español)', '');
     for (const f of getAllFaqs('es')) L.push(`- P: ${f.q} R: ${f.a}`);
   }
-  L.push('', '## Contact', '', '- Email: info@myloyalink.com', '- Phone: +1 609-912-6800', '- [App and login](https://app.myloyalink.com)', '');
+  L.push('', '## Contact', '', '- Email: info@myloyalink.com', '- Phone: +1 609-912-6800', `- [App and login](${LOGIN_URL})`, '');
   return L.join('\n');
 }
