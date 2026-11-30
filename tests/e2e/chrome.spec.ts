@@ -13,7 +13,7 @@ test('html lang follows the locale', async ({page}) => {
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
 });
 
-test.fixme('language switch keeps the page', async ({page}) => {
+test('language switch keeps the page', async ({page}) => {
   await page.goto('/es/industrias/barberias');
   await page.getByRole('link', {name: 'EN', exact: true}).click();
   await expect(page).toHaveURL(/\/en\/industries\/barbershops$/);
