@@ -59,6 +59,14 @@ export function alternatesFor(key: PageKey, itemId?: string): Record<Locale | 'x
   return out;
 }
 
+/** Counterpart of `pathname` in another locale; falls back to that locale's home. */
+export function switchLocalePath(pathname: string, target: Locale): string {
+  const [first, ...segs] = pathname.split('/').filter(Boolean);
+  const from = locales.find((l) => l === first);
+  const route = from ? resolve(from, segs) : null;
+  return route ? pathFor(target, route.key, route.itemId) : pathFor(target, 'home');
+}
+
 export function allPages(): Route[] {
   return [
     {key: 'home'},

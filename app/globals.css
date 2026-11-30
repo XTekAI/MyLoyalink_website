@@ -42,3 +42,5 @@ img { max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+.skip { position: absolute; left: -999px; top: 8px; z-index: 100; background: var(--color-gold); color: var(--color-navy); padding: 10px 16px; border-radius: 10px; font-weight: 700; }
+.skip:focus { left: 12px; }

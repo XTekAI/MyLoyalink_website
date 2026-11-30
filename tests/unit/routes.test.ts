@@ -1,6 +1,6 @@
 import {describe, expect, test} from 'vitest';
 import {locales} from '@/lib/i18n';
-import {pathFor, resolve, alternatesFor, allPages} from '@/lib/routes';
+import {pathFor, resolve, alternatesFor, allPages, switchLocalePath} from '@/lib/routes';
 import {signupHref, SIGNUP_BASE} from '@/lib/links';
 
 describe('pathFor', () => {
@@ -52,6 +52,13 @@ test('every page round-trips through resolve', () => {
       expect(resolve(locale, segs)).toEqual(p.itemId ? {key: p.key, itemId: p.itemId} : {key: p.key});
     }
   }
+});
+
+test('switchLocalePath maps a deep page to its counterpart', () => {
+  expect(switchLocalePath('/es/industrias/barberias', 'en')).toBe('/en/industries/barbershops');
+  expect(switchLocalePath('/en/features/geopush', 'es')).toBe('/es/funciones/geopush');
+  expect(switchLocalePath('/en', 'es')).toBe('/es');
+  expect(switchLocalePath('/en/nope', 'es')).toBe('/es');
 });
 
 test('signupHref', () => {
