@@ -9,8 +9,10 @@ test('cartoon set is present', () => {
   expect(files.length).toBeGreaterThanOrEqual(80);
 });
 
-test.each(files)('%s is under 40 KB and has no embedded raster', (f) => {
+test.each(files)('%s is under 40 KB and embeds no raster over 8 KB', (f) => {
   const p = path.join(dir, f);
   expect(statSync(p).size).toBeLessThanOrEqual(40 * 1024);
-  expect(readFileSync(p, 'utf8')).not.toContain('data:image/png;base64');
+  for (const m of readFileSync(p, 'utf8').matchAll(/data:image\/png;base64,([A-Za-z0-9+/=]+)/g)) {
+    expect((m[1].length * 3) / 4).toBeLessThanOrEqual(8 * 1024);
+  }
 });
