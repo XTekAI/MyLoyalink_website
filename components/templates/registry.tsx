@@ -7,6 +7,7 @@ import type {IndustryId} from '@/content/slugs';
 import {IndustryPage} from './IndustryPage';
 import {IndustriesIndex} from './IndustriesIndex';
 import {FeaturePage, FeaturesIndex} from './FeaturePage';
+import {FaqPage, HowPage, PricingPage, ProsePage} from './SectionTemplates';
 import {featureById} from '@/content/features';
 import type {FeatureId} from '@/content/slugs';
 
@@ -19,6 +20,13 @@ const sectionMeta = (key: keyof typeof sectionPages) => (locale: Locale) =>
 export const sectionTemplates: Partial<Record<string, SectionTpl>> = {
   industries: {metadata: sectionMeta('industries'), render: (l) => <IndustriesIndex locale={l} />},
   features: {metadata: sectionMeta('features'), render: (l) => <FeaturesIndex locale={l} />},
+  pricing: {metadata: sectionMeta('pricing'), render: (l) => <PricingPage locale={l} />},
+  how: {metadata: sectionMeta('how'), render: (l) => <HowPage locale={l} />},
+  faq: {metadata: sectionMeta('faq'), render: (l) => <FaqPage locale={l} />},
+  about: {metadata: sectionMeta('about'), render: (l) => <ProsePage locale={l} pageKey="about" file="about" art={<img src="/cartoon/esc-muestra-clientes.svg" alt="" width={360} height={540} style={{width: 360, height: 'auto', borderRadius: 30, border: '4px solid #14161C'}} />} />},
+  privacy: {metadata: sectionMeta('privacy'), render: (l) => <ProsePage locale={l} pageKey="privacy" file="privacy" />},
+  terms: {metadata: sectionMeta('terms'), render: (l) => <ProsePage locale={l} pageKey="terms" file="terms" />},
+  cookies: {metadata: sectionMeta('cookies'), render: (l) => <ProsePage locale={l} pageKey="cookies" file="cookies" />},
 };
 
 export const itemTemplates: Partial<Record<string, ItemTpl>> = {

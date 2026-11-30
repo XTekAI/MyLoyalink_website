@@ -12,7 +12,28 @@ export const homeSeo: SectionPage = {
   intro: {en: '', es: ''},
 };
 
-export const sectionPages: Record<'pricing' | 'how' | 'faq' | 'about' | 'features' | 'industries', SectionPage> = {
+export const sectionPages: Record<'pricing' | 'how' | 'faq' | 'about' | 'features' | 'industries' | 'privacy' | 'terms' | 'cookies', SectionPage> = {
+  privacy: {
+    keyword: {en: 'privacy policy', es: 'política de privacidad'},
+    h1: {en: 'Privacy policy', es: 'Política de privacidad'},
+    title: {en: 'Privacy Policy | MyLoyalink', es: 'Política de privacidad | MyLoyalink'},
+    description: {en: 'How MyLoyalink collects, uses, shares and protects information for business owners and their customers.', es: 'Cómo MyLoyalink recopila, usa, comparte y protege la información de los negocios y de sus clientes.'},
+    intro: {en: '', es: ''},
+  },
+  terms: {
+    keyword: {en: 'terms of service', es: 'términos de servicio'},
+    h1: {en: 'Terms of service', es: 'Términos de servicio'},
+    title: {en: 'Terms of Service | MyLoyalink', es: 'Términos de servicio | MyLoyalink'},
+    description: {en: 'The terms that govern the use of the MyLoyalink digital loyalty platform.', es: 'Los términos que rigen el uso de la plataforma de fidelización digital MyLoyalink.'},
+    intro: {en: '', es: ''},
+  },
+  cookies: {
+    keyword: {en: 'cookie policy', es: 'política de cookies'},
+    h1: {en: 'Cookie policy', es: 'Política de cookies'},
+    title: {en: 'Cookie Policy | MyLoyalink', es: 'Política de cookies | MyLoyalink'},
+    description: {en: 'Which cookies MyLoyalink uses and how you can manage them.', es: 'Qué cookies usa MyLoyalink y cómo puedes gestionarlas.'},
+    intro: {en: '', es: ''},
+  },
   pricing: {
     keyword: {en: 'loyalty program pricing', es: 'precios del programa de fidelización'},
     h1: {en: 'Loyalty program pricing that grows with you', es: 'Precios del programa de fidelización que crecen contigo'},

@@ -44,3 +44,31 @@ test('index pages list every item', async ({page}) => {
   await expect(page.locator('h1')).toHaveCount(1);
   await expect(page.locator('a[href^="/en/industries/"]').filter({hasNot: page.locator('nav a')})).toHaveCount(14); // 7 cards + 7 footer links
 });
+
+const SECTIONS: [string, string, RegExp][] = [
+  ['/en/pricing', '/es/precios', /pricing|precios/i],
+  ['/en/how-it-works', '/es/como-funciona', /digital loyalty card|tarjeta de fidelidad digital/i],
+  ['/en/faq', '/es/preguntas-frecuentes', /questions|preguntas/i],
+  ['/en/about', '/es/nosotros', /myloyalink/i],
+  ['/en/privacy-policy', '/es/politica-de-privacidad', /privacy|privacidad/i],
+  ['/en/terms-of-service', '/es/terminos-de-servicio', /terms|términos/i],
+  ['/en/cookie-policy', '/es/politica-de-cookies', /cookie/i],
+  ['/en/features', '/es/funciones', /features|funciones/i],
+];
+for (const [en, es, h1] of SECTIONS) {
+  for (const path of [en, es]) {
+    test(`section ${path}`, async ({page}) => {
+      const res = await page.goto(path);
+      expect(res?.status()).toBe(200);
+      await expect(page.locator('h1')).toHaveCount(1);
+      await expect(page.locator('h1')).toHaveText(h1);
+      await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `${SITE}${path}`);
+      await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(3);
+    });
+  }
+}
+
+test('legal text is the production text', async ({page}) => {
+  await page.goto('/es/politica-de-privacidad');
+  await expect(page.locator('article')).toContainText('MyLoyalink es operado por Xtek AI LLC');
+});
