@@ -26,7 +26,7 @@ export function Notifications({locale}: {locale: Locale}) {
         <div className={s.bento}>
           <Reveal className={`${s.card} ${s.c1}`}>
             <span className={s.newTag}>{t.isNew}</span>
-            <img src="/cartoon/ic-cumpleanos.svg" alt="" width={78} height={78} />
+            <img loading="lazy" decoding="async" src="/cartoon/ic-cumpleanos.svg" alt="" width={78} height={78} />
             <h3>{t.a1h}</h3><p>{t.a1p}</p>
             <div className={s.mini}>
               <Phone lock className={s.miniPhone}>
@@ -37,19 +37,19 @@ export function Notifications({locale}: {locale: Locale}) {
           </Reveal>
           <Reveal className={`${s.card} ${s.c2}`} delay={80}>
             <span className={s.newTag}>{t.isNew}</span>
-            <img src="/cartoon/ic-aniversario.svg" alt="" width={78} height={78} />
+            <img loading="lazy" decoding="async" src="/cartoon/ic-aniversario.svg" alt="" width={78} height={78} />
             <h3>{t.a2h}</h3><p>{t.a2p}</p>
             <Notification app="Fade & Co." time={t.now} icon="aniversario" text={t.a2n} className={s.cardNote} />
           </Reveal>
           <Reveal className={`${s.card} ${s.c3}`} delay={160}>
             <span className={s.newTag}>{t.isNew}</span>
-            <img src="/cartoon/ic-inactividad.svg" alt="" width={78} height={78} />
+            <img loading="lazy" decoding="async" src="/cartoon/ic-inactividad.svg" alt="" width={78} height={78} />
             <h3>{t.a3h}</h3><p>{t.a3p}</p>
             <Notification app="Café Luna" time={t.now} icon="inactividad" text={t.a3n} className={s.cardNote} />
           </Reveal>
           <Reveal className={`${s.card} ${s.c4}`} delay={240}>
             <span className={s.newTag}>{t.isNew}</span>
-            <img src="/cartoon/ic-recompensa.svg" alt="" width={78} height={78} />
+            <img loading="lazy" decoding="async" src="/cartoon/ic-recompensa.svg" alt="" width={78} height={78} />
             <h3>{t.a4h}</h3><p>{t.a4p}</p>
             <div className={s.row}>
               <div className={s.meter} aria-hidden="true">{Array.from({length: 10}, (_, i) => <i key={i} className={i < 9 ? s.mOn : ''} />)}</div>

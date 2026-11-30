@@ -44,7 +44,7 @@ export function HeroPhones({locale}: {locale: Locale}) {
         <span data-hero-phone className={s.marker} />
         <div className={s.reward}>
           <div className={s.coin}><img src="/cartoon/ic-recompensa.svg" alt="" width={96} height={96} /></div>
-          <h2 className={s.rewardH}>{t.giftTitle}</h2>
+          <p className={s.rewardH}>{t.giftTitle}</p>
           <p>{t.giftSub}</p>
         </div>
         <div className={s.wrapGift} aria-hidden="true">

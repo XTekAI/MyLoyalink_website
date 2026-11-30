@@ -26,7 +26,7 @@ export function HowItWorks({locale, headingLevel = 2}: {locale: Locale; headingL
           <svg className={s.trail} viewBox="0 0 1000 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 180 -10, 320 90, 500 40 S 820 -10, 1000 40" /></svg>
           {steps.map((st) => (
             <li key={st.icon} className={s.step} data-how-step>
-              <img src={`/cartoon/ic-${st.icon}.svg`} alt="" width={96} height={96} />
+              <img loading="lazy" decoding="async" src={`/cartoon/ic-${st.icon}.svg`} alt="" width={96} height={96} />
               <div><h3>{st.h}</h3><p>{st.p}</p></div>
             </li>
           ))}
@@ -50,7 +50,7 @@ export function GeoPush({locale}: {locale: Locale}) {
           <i className={s.blk} style={{left: 330, top: 250, width: 110, height: 80}} />
           <i className={s.blk} style={{left: 60, top: 40, width: 120, height: 60}} />
           <span className={s.rp} /><span className={s.rp} style={{animationDelay: '1s'}} /><span className={s.rp} style={{animationDelay: '2s'}} />
-          <img className={s.pin} src="/cartoon/ic-geopush.svg" alt="" width={96} height={96} />
+          <img loading="lazy" decoding="async" className={s.pin} src="/cartoon/ic-geopush.svg" alt="" width={96} height={96} />
           <span className={s.walker} />
           <Notification app="Fade & Co." time={t.now} icon="geopush" text={t.geoN} className={s.geoNote} />
         </div>
@@ -109,7 +109,7 @@ export function FinalCta({locale}: {locale: Locale}) {
     <section className={s.final}>
       <div className={s.fin}>
         <svg viewBox="0 0 1200 500" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="600" cy="250" rx="560" ry="200" fill="none" stroke="rgba(18,27,40,.12)" strokeWidth="1.5" /><ellipse cx="600" cy="250" rx="380" ry="300" fill="none" stroke="rgba(18,27,40,.08)" strokeWidth="1.5" transform="rotate(-14 600 250)" /><circle cx="1150" cy="200" r="12" fill="#121B28" /><circle cx="90" cy="320" r="8" fill="#fff" /></svg>
-        <img className={s.finOrbi} src="/cartoon/orbi-telefono.svg" alt="" width={170} height={255} />
+        <img loading="lazy" decoding="async" className={s.finOrbi} src="/cartoon/orbi-telefono.svg" alt="" width={170} height={255} />
         <h2>{t.fH}</h2>
         <p>{t.fP}</p>
         <Button href={signupHref()} variant="navy" arrow>{t.ctaTrial}</Button>

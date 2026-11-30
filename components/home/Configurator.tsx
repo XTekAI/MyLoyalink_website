@@ -30,7 +30,7 @@ export function Configurator({locale}: {locale: Locale}) {
           <div className={s.chips}>
             {industries.map((x, k) => (
               <button key={x.id} className={`${s.chip} ${k === ind ? s.chipOn : ''}`} onClick={() => setInd(k)} aria-pressed={k === ind}>
-                <img src={`/cartoon/negocio-${x.demo.storefront}.svg`} alt="" width={34} height={34} />{x.name[locale]}
+                <img loading="lazy" decoding="async" src={`/cartoon/negocio-${x.demo.storefront}.svg`} alt="" width={34} height={34} />{x.name[locale]}
               </button>
             ))}
           </div>

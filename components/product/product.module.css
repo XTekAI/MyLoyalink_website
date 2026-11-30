@@ -44,7 +44,7 @@
 .noteIcon img { width: 34px; height: 34px; }
 .noteText { font-size: 12.5px; line-height: 1.35; font-weight: 600; }
 .noteHead { display: flex; justify-content: space-between; gap: 8px; font-weight: 700; }
-.noteHead span { color: #777; font-weight: 600; }
+.noteHead span { color: #5B6475; font-weight: 600; }
 .hidden { transform: translateY(-24px) scale(.94); opacity: 0; }
 .shown { transform: none; opacity: 1; }
 .anim { transition: transform .6s var(--pop), opacity .5s var(--ease); }

@@ -36,7 +36,7 @@
 .coin { width: 124px; height: 124px; border-radius: 50%; display: grid; place-items: center; background: radial-gradient(circle at 35% 30%, var(--color-gold-2), var(--color-gold) 60%, var(--color-gold-3));
   box-shadow: 0 0 0 10px rgba(242, 176, 6, .12), 0 0 0 22px rgba(242, 176, 6, .06); transform: scale(.4); opacity: 0; transition: transform .7s var(--pop) .9s, opacity .4s .9s; }
 .opened .coin { transform: none; opacity: 1; }
-.rewardH { font-size: 26px; margin-top: 26px; }
+.rewardH { font: 400 26px/1.05 var(--font-display); margin-top: 26px; }
 .wrapGift { position: absolute; inset: 0; z-index: 5; transition: transform .9s var(--ease) .25s;
   background: radial-gradient(circle, rgba(248, 210, 55, .55) 1.4px, transparent 1.6px) 0 0/18px 18px, linear-gradient(160deg, #22324B, #121B28); }
 .ribV { position: absolute; left: 50%; top: 0; bottom: 0; width: 38px; transform: translateX(-50%); background: linear-gradient(90deg, var(--color-gold-3), var(--color-gold-2) 50%, var(--color-gold-3)); transition: transform .5s var(--ease); }

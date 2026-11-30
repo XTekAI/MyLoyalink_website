@@ -4,7 +4,7 @@ import type {Faq, SectionPage} from './types';
 export const homeSeo: SectionPage = {
   keyword: {en: 'digital loyalty program', es: 'programa de fidelización digital'},
   h1: {en: 'The digital loyalty program that turns first visits into regulars', es: 'El programa de fidelización digital que hace que tus clientes vuelvan'},
-  title: {en: 'Digital Loyalty Program in Apple & Google Wallet | MyLoyalink', es: 'Programa de fidelización digital | MyLoyalink'},
+  title: {en: 'Digital Loyalty Program | Apple & Google Wallet | MyLoyalink', es: 'Programa de fidelización digital | MyLoyalink'},
   description: {
     en: 'Create a branded loyalty card in Apple Wallet and Google Wallet. Stamps, rewards and automatic reminders that bring customers back. 14 days free.',
     es: 'Crea tu tarjeta de fidelidad en Apple Wallet y Google Wallet. Sellos, premios y recordatorios automáticos que traen de vuelta a tus clientes.',

@@ -2,7 +2,7 @@ import s from './product.module.css';
 
 export function Stamps({on, total = 10, className = ''}: {on: number; total?: number; className?: string}) {
   return (
-    <div className={`${s.stamps} ${className}`} aria-label={`${on} / ${total}`}>
+    <div className={`${s.stamps} ${className}`} role="img" aria-label={`${on} / ${total}`}>
       {Array.from({length: total}, (_, i) => {
         const filled = i < on;
         const gift = i === total - 1;

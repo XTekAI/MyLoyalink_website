@@ -4,10 +4,12 @@ import {useInView} from './Reveal';
 /** Gold word with an orbit underline that draws itself when it enters the viewport. */
 export function Underline({children, accent, color}: {children: React.ReactNode; accent?: boolean; color?: string}) {
   const [ref, inView] = useInView<HTMLSpanElement>(0.4);
+  // Long phrases may wrap on narrow screens; short accent words stay on one line.
+  const long = typeof children === 'string' && children.length > 16;
   return (
     <span
       ref={ref}
-      style={{position: 'relative', display: 'inline-block', whiteSpace: 'nowrap', color: color ?? 'var(--color-gold)', fontFamily: accent ? 'var(--font-accent)' : undefined, fontSize: accent ? '1.06em' : undefined}}
+      style={{position: 'relative', display: 'inline-block', whiteSpace: long ? 'normal' : 'nowrap', maxWidth: '100%', color: color ?? 'var(--color-gold)', fontFamily: accent ? 'var(--font-accent)' : undefined, fontSize: accent ? '1.06em' : undefined}}
     >
       {children}
       <svg viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true" style={{position: 'absolute', left: '-2%', bottom: '-.22em', width: '104%', height: '.42em', overflow: 'visible'}}>

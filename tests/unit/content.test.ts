@@ -4,7 +4,7 @@ import {industries} from '@/content/industries';
 import {features} from '@/content/features';
 import {plans} from '@/content/plans';
 import {ui} from '@/content/ui';
-import {homeFaq, sectionPages} from '@/content/pages';
+import {homeFaq, homeSeo, sectionPages} from '@/content/pages';
 
 const EMOJI = /\p{Extended_Pictographic}/u;
 const DASH = /[—–]/;
@@ -33,7 +33,7 @@ test.each(locales)('industries have pains (%s)', (l) => {
 });
 
 test.each(locales)('section pages have seo fields (%s)', (l) => {
-  for (const p of Object.values(sectionPages)) {
+  for (const p of [homeSeo, ...Object.values(sectionPages)]) {
     expect(p.h1[l].toLowerCase()).toContain(p.keyword[l].toLowerCase());
     expect(p.title[l].length).toBeLessThanOrEqual(60);
     expect(p.description[l].length).toBeLessThanOrEqual(155);

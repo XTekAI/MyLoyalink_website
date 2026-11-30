@@ -46,7 +46,7 @@ export function StampStory({locale}: {locale: Locale}) {
       <div className={`${s.rain} ${done ? s.rainGo : ''}`} aria-hidden="true">{RAIN.map((r, i) => <i key={i} style={{left: `${r.left}%`, animationDelay: `${r.delay}s`, height: r.h}} />)}</div>
       <div className={`wrap ${s.storyGrid}`}>
         <div>
-          <h2 className={s.h2dark}>{t.sH} <Underline color="var(--color-gold-3)">{t.sA}</Underline></h2>
+          <h2 className={s.h2dark}>{t.sH} <Underline color="var(--color-gold-ink)">{t.sA}</Underline></h2>
           <p className={s.leadDark}>{t.sLead}</p>
         </div>
         <div className={s.center} ref={ref}>
@@ -56,7 +56,7 @@ export function StampStory({locale}: {locale: Locale}) {
               corner={<span className={s.tagSmall}>{t.coffeeShop}</span>} />
             <span className={s.srOnly} data-stamp-count>{n}</span>
             <div className={`${s.done} ${done ? s.doneOn : ''}`}>
-              <img src="/cartoon/ic-recompensa.svg" alt="" width={90} height={90} />
+              <img loading="lazy" decoding="async" src="/cartoon/ic-recompensa.svg" alt="" width={90} height={90} />
               <h3>{t.doneH}</h3><p>{t.doneP}</p>
             </div>
           </Phone>

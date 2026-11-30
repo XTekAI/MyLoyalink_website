@@ -14,6 +14,7 @@ test('sitemap has every page in both locales with hreflang alternates', () => {
     'x-default': 'https://www.myloyalink.com/en/industries/barbershops',
   });
   expect(new Set(entries.map((e) => e.url)).size).toBe(48);
+  expect(entries.every((e) => e.lastModified)).toBe(true);
 });
 
 test('robots allows crawlers and AI bots and points to the sitemap', () => {
@@ -23,6 +24,7 @@ test('robots allows crawlers and AI bots and points to the sitemap', () => {
   expect(agents).toEqual(expect.arrayContaining(['*', 'GPTBot', 'ClaudeBot', 'PerplexityBot', 'Google-Extended']));
   expect(rules.every((x) => x.allow === '/')).toBe(true);
   expect(r.sitemap).toBe('https://www.myloyalink.com/sitemap.xml');
+  expect(r.host).toBeUndefined();
 });
 
 test('llms.txt summarizes product, plans, notification kinds and links every page', () => {

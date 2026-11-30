@@ -44,10 +44,10 @@ export function ScheduleComposer({locale, business = 'Café Ana', presetIndex = 
     <section className={s.sched} id="scheduled">
       <div className={`wrap ${s.schedGrid}`}>
         <div>
-          <h2 className={s.h2dark}>{t.scH} <Underline color="var(--color-gold-3)">{t.scA}</Underline></h2>
+          <h2 className={s.h2dark}>{t.scH} <Underline color="var(--color-gold-ink)">{t.scA}</Underline></h2>
           <p className={s.leadDark}>{t.scLead}</p>
           <div className={s.composer} data-composer>
-            <div className={s.cmpTop}><img src="/cartoon/ic-notificacion.svg" alt="" width={44} height={44} /><b>{t.scNew}</b></div>
+            <div className={s.cmpTop}><img loading="lazy" decoding="async" src="/cartoon/ic-notificacion.svg" alt="" width={44} height={44} /><b>{t.scNew}</b></div>
             <div className={s.presets}>
               {PRESETS[locale].map(([label, text], i) => (
                 <button key={label} data-preset className={`${s.preset} ${i === p ? s.presetOn : ''}`} onClick={() => { setP(i); setMsg(text); }}>{label}</button>
@@ -68,7 +68,7 @@ export function ScheduleComposer({locale, business = 'Café Ana', presetIndex = 
           </div>
         </div>
         <div className={s.schedVis} ref={ref}>
-          <img className={s.sOwner} src="/cartoon/ana-cafe-telefono.svg" alt="" width={220} height={330} />
+          <img loading="lazy" decoding="async" className={s.sOwner} src="/cartoon/ana-cafe-telefono.svg" alt="" width={220} height={330} />
           <Phone lock className={s.tilt}>
             <LockClock time={time} date={day} />
             <div style={{padding: '24px 10px 0'}} aria-live="polite">

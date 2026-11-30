@@ -35,7 +35,7 @@ export function IndustrySwitcher({locale}: {locale: Locale}) {
         <div className={s.tabs} role="tablist" aria-label={t.nIndustries}>
           {industries.map((x, k) => (
             <button key={x.id} role="tab" aria-selected={k === i} data-industry-tab={x.id} className={`${s.tab} ${k === i ? s.tabOn : ''}`} onClick={() => pick(k)}>
-              <span className={s.thumb}><img src={`/cartoon/negocio-${x.demo.storefront}.svg`} alt="" width={134} height={134} /></span>
+              <span className={s.thumb}><img loading="lazy" decoding="async" src={`/cartoon/negocio-${x.demo.storefront}.svg`} alt="" width={134} height={134} /></span>
               {x.name[locale]}
             </button>
           ))}
@@ -44,7 +44,7 @@ export function IndustrySwitcher({locale}: {locale: Locale}) {
           <div className={s.core}>
             <div key={`p${tick}`} className={`${s.passWrap} ${s.swap}`}>
               <PassCard business={ind.demo.business} colors={ind.demo.colors} stampsOn={ind.demo.stampsOn} rewardLabel={t.nextReward} reward={ind.setup[locale].reward} stampsLabel={t.stamps} className={s.pass} />
-              <img className={s.owner} src={`/cartoon/${ind.demo.owner}-saluda.svg`} alt="" width={190} height={285} />
+              <img loading="lazy" decoding="async" className={s.owner} src={`/cartoon/${ind.demo.owner}-saluda.svg`} alt="" width={190} height={285} />
             </div>
             <div key={`t${tick}`} className={`${s.text} ${s.swap}`}>
               <h3>{ind.name[locale]}</h3>

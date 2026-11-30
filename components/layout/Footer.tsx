@@ -20,26 +20,26 @@ export function Footer({locale}: {locale: Locale}) {
     <footer className={s.footer}>
       <div className={`wrap ${s.fgrid}`}>
         <div>
-          <img src="/brand/logo-dark-bg.png" alt="MyLoyalink" width={150} height={54} />
+          <img loading="lazy" decoding="async" src="/brand/logo-dark-bg.png" alt="MyLoyalink" width={150} height={54} />
           <p className={s.ftag}>{t.ftTag}</p>
           <p className={s.contact}>info@myloyalink.com<br />+1 609-912-6800</p>
         </div>
         <div>
-          <h2>{t.ftProduct}</h2>
+          <p className={s.fh}>{t.ftProduct}</p>
           <Link href={pathFor(locale, 'features')}>{t.nFeatures}</Link>
           {features.map((f) => <Link key={f.id} href={pathFor(locale, 'feature', f.id)}>{f.name[locale]}</Link>)}
           <Link href={pathFor(locale, 'pricing')}>{t.nPricing}</Link>
         </div>
         <div>
-          <h2>{t.ftIndustries}</h2>
+          <p className={s.fh}>{t.ftIndustries}</p>
           {industries.map((i) => <Link key={i.id} href={pathFor(locale, 'industry', i.id)}>{i.name[locale]}</Link>)}
         </div>
         <div>
-          <h2>{t.ftCompany}</h2>
+          <p className={s.fh}>{t.ftCompany}</p>
           <Link href={pathFor(locale, 'about')}>{locale === 'es' ? 'Nosotros' : 'About'}</Link>
           <Link href={pathFor(locale, 'how')}>{t.nHow}</Link>
           <Link href={pathFor(locale, 'faq')}>FAQ</Link>
-          <h2 style={{marginTop: 22}}>{t.ftLegal}</h2>
+          <p className={s.fh} style={{marginTop: 22}}>{t.ftLegal}</p>
           <Link href={pathFor(locale, 'privacy')}>{locale === 'es' ? 'Privacidad' : 'Privacy Policy'}</Link>
           <Link href={pathFor(locale, 'terms')}>{locale === 'es' ? 'Términos' : 'Terms of Service'}</Link>
           <Link href={pathFor(locale, 'cookies')}>{locale === 'es' ? 'Cookies' : 'Cookie Policy'}</Link>

@@ -15,7 +15,7 @@ export function Notification({app, text, time, icon, show = true, animate, class
   const state = animate ? `${s.anim} ${show ? s.shown : s.hidden}` : '';
   return (
     <div className={`${s.note} ${state} ${className}`} style={style} role="status">
-      <div className={s.noteIcon}><img src={`/cartoon/ic-${icon}.svg`} alt="" width={34} height={34} /></div>
+      <div className={s.noteIcon}><img loading="lazy" decoding="async" src={`/cartoon/ic-${icon}.svg`} alt="" width={34} height={34} /></div>
       <div className={s.noteText}>
         <div className={s.noteHead}>{app} <span>{time}</span></div>
         {text}

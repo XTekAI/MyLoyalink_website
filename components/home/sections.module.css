@@ -23,8 +23,8 @@
 .rainGo i { animation: fall 1.8s linear 2; }
 @keyframes fall { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translateY(1100px); opacity: 0; } }
 .visits { list-style: none; padding: 0; margin: 0; }
-.visits li { display: flex; align-items: center; gap: 14px; padding: 12px 14px; border-radius: 16px; color: #9AA3B2; transition: background .4s var(--ease), color .4s; }
-.vNum { width: 30px; height: 30px; border-radius: 50%; border: 1.6px solid #C9CFDA; display: grid; place-items: center; font: 700 12px var(--font-body); flex: none; transition: background .4s, border-color .4s; }
+.visits li { display: flex; align-items: center; gap: 14px; padding: 12px 14px; border-radius: 16px; color: #5B6475; transition: background .4s var(--ease), color .4s; }
+.vNum { width: 30px; height: 30px; border-radius: 50%; border: 1.6px solid #8C95A6; display: grid; place-items: center; font: 700 12px var(--font-body); flex: none; transition: background .4s, border-color .4s; }
 .visits b { display: block; font-size: 16px; }
 .visits small { font-size: 12.5px; }
 .vPlus { margin-left: auto; font: 400 16px var(--font-display); }

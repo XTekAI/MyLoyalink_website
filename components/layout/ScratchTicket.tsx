@@ -62,7 +62,7 @@ export function ScratchTicket({locale}: {locale: Locale}) {
     <>
       <div className={s.backdrop} onClick={close} aria-hidden="true" />
       <div className={`${s.scratch} ${won ? s.won : ''}`} role="dialog" aria-modal="true" aria-labelledby="sk-title">
-        <img className={s.lumi} src="/cartoon/lumi-cabeza.svg" alt="" width={150} height={140} />
+        <img loading="lazy" decoding="async" className={s.lumi} src="/cartoon/lumi-cabeza.svg" alt="" width={150} height={140} />
         <button className={s.x} onClick={close} aria-label={t.close}>×</button>
         <div className={s.kicker}>{t.skK}</div>
         <h2 id="sk-title" className={s.skH}>{t.skH}</h2>

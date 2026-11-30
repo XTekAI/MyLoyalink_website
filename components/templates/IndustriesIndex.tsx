@@ -14,12 +14,12 @@ export function IndustriesIndex({locale}: {locale: Locale}) {
   return (
     <>
       <PageHero h1={p.h1[locale]} intro={p.intro[locale]} crumbs={[homeCrumb(locale), {name: t.nIndustries, path: pathFor(locale, 'industries')}]}
-        art={<img src="/cartoon/esc-muestra-clientes.svg" alt="" width={360} height={540} className={s.sceneArt} />} />
+        art={<img loading="lazy" decoding="async" src="/cartoon/esc-muestra-clientes.svg" alt="" width={360} height={540} className={s.sceneArt} />} />
       <section className={s.paper}>
         <div className={`wrap ${s.cardGrid}`}>
           {industries.map((i) => (
             <Link key={i.id} href={pathFor(locale, 'industry', i.id)} className={s.bigCard}>
-              <img src={`/cartoon/negocio-${i.demo.storefront}.svg`} alt="" width={600} height={600} />
+              <img loading="lazy" decoding="async" src={`/cartoon/negocio-${i.demo.storefront}.svg`} alt="" width={600} height={600} />
               <div>
                 <h2>{i.name[locale]}</h2>
                 <p>{i.description[locale]}</p>

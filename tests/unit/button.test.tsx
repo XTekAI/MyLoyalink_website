@@ -1,12 +1,20 @@
 import {expect, test} from 'vitest';
 import {renderToStaticMarkup} from 'react-dom/server';
-import {contrast} from '@/lib/color';
+import {contrast, lightTones} from '@/lib/color';
 import {Button, buttonColors} from '@/components/ui/Button';
 import {Stamps} from '@/components/product/Stamps';
 
 test('contrast helper matches WCAG reference values', () => {
   expect(contrast('#000000', '#FFFFFF')).toBeCloseTo(21, 0);
   expect(contrast('#777777', '#FFFFFF')).toBeCloseTo(4.48, 1);
+});
+
+test('text tones for light sections meet WCAG', () => {
+  // gold accent words in large headings on paper: >= 3:1 (large text)
+  expect(contrast(lightTones.goldInk, '#F2F4F8')).toBeGreaterThanOrEqual(3);
+  // secondary text on paper and on the notification card: >= 4.5:1
+  expect(contrast(lightTones.muted, '#F2F4F8')).toBeGreaterThanOrEqual(4.5);
+  expect(contrast(lightTones.noteTime, '#EBEDF2')).toBeGreaterThanOrEqual(4.5);
 });
 
 test.each(Object.entries(buttonColors))('%s button text is readable (>= 4.5:1)', (_v, c) => {

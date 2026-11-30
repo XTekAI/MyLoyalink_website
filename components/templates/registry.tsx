@@ -23,7 +23,7 @@ export const sectionTemplates: Partial<Record<string, SectionTpl>> = {
   pricing: {metadata: sectionMeta('pricing'), render: (l) => <PricingPage locale={l} />},
   how: {metadata: sectionMeta('how'), render: (l) => <HowPage locale={l} />},
   faq: {metadata: sectionMeta('faq'), render: (l) => <FaqPage locale={l} />},
-  about: {metadata: sectionMeta('about'), render: (l) => <ProsePage locale={l} pageKey="about" file="about" art={<img src="/cartoon/esc-muestra-clientes.svg" alt="" width={360} height={540} style={{width: 360, height: 'auto', borderRadius: 30, border: '4px solid #14161C'}} />} />},
+  about: {metadata: sectionMeta('about'), render: (l) => <ProsePage locale={l} pageKey="about" file="about" art={<img loading="lazy" decoding="async" src="/cartoon/esc-muestra-clientes.svg" alt="" width={360} height={540} style={{width: 360, height: 'auto', borderRadius: 30, border: '4px solid #14161C'}} />} />},
   privacy: {metadata: sectionMeta('privacy'), render: (l) => <ProsePage locale={l} pageKey="privacy" file="privacy" />},
   terms: {metadata: sectionMeta('terms'), render: (l) => <ProsePage locale={l} pageKey="terms" file="terms" />},
   cookies: {metadata: sectionMeta('cookies'), render: (l) => <ProsePage locale={l} pageKey="cookies" file="cookies" />},

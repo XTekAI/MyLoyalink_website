@@ -5,6 +5,8 @@ import {plans} from '@/content/plans';
 import type {Faq} from '@/content/types';
 
 export const SITE = 'https://www.myloyalink.com';
+/** Date the site content last changed; bump it when copy or pages change. */
+export const CONTENT_UPDATED = '2026-11-30';
 const abs = (path: string) => `${SITE}${path}`;
 const ogLocale: Record<Locale, string> = {en: 'en_US', es: 'es_ES'};
 

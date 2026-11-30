@@ -37,7 +37,7 @@
 /* FOOTER */
 .footer { border-top: 1px solid var(--line); padding: 64px 0 28px; color: var(--color-mut); font-size: 14.5px; }
 .fgrid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 36px; }
-.fgrid h2 { font: 400 17px var(--font-display); color: #fff; margin: 0 0 12px; }
+.fh { font: 400 17px var(--font-display); color: #fff; margin: 0 0 12px; }
 .fgrid a { display: block; padding: 5px 0; transition: color .2s; }
 .fgrid a:hover { color: var(--color-gold); }
 .fgrid img { height: 40px; width: auto; }

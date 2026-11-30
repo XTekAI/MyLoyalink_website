@@ -32,7 +32,7 @@ export function HowPage({locale}: {locale: Locale}) {
   return (
     <>
       <PageHero h1={p.h1[locale]} intro={p.intro[locale]} crumbs={crumbsFor(locale, 'how')}
-        art={<img className={s.featIcon} src="/cartoon/lumi-saluda.svg" alt="" width={260} height={390} style={{height: 'auto'}} />} />
+        art={<img loading="lazy" decoding="async" className={s.featIcon} src="/cartoon/lumi-saluda.svg" alt="" width={260} height={390} style={{height: 'auto'}} />} />
       <HowItWorks locale={locale} />
       <Tale locale={locale} />
       <Notifications locale={locale} />
