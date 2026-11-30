@@ -3,7 +3,7 @@ import {pathFor} from './routes';
 import {plans} from '@/content/plans';
 import {industries} from '@/content/industries';
 import {features} from '@/content/features';
-import {homeFaq} from '@/content/pages';
+import {getAllFaqs} from '@/content/faq';
 
 /** llms.txt (full=false) or llms-full.txt (full=true), generated from site content. */
 export function buildLlms(full: boolean): string {
@@ -36,9 +36,11 @@ export function buildLlms(full: boolean): string {
     if (full) L.push(...f.bullets.es.map((b) => `  - ${b}`), ...f.faqs.es.map((q) => `  P: ${q.q} R: ${q.a}`));
   }
   if (full) {
-    L.push('', '## FAQ', '');
-    for (const f of homeFaq.en) L.push(`- Q: ${f.q} A: ${f.a}`);
+    L.push('', '## FAQ (English)', '');
+    for (const f of getAllFaqs('en')) L.push(`- Q: ${f.q} A: ${f.a}`);
+    L.push('', '## Preguntas frecuentes (Español)', '');
+    for (const f of getAllFaqs('es')) L.push(`- P: ${f.q} R: ${f.a}`);
   }
-  L.push('', '## Contact', '', '- Email: info@myloyalink.com', '- Phone: +1 609-912-6800', '- App and login: https://app.myloyalink.com', '');
+  L.push('', '## Contact', '', '- Email: info@myloyalink.com', '- Phone: +1 609-912-6800', '- [App and login](https://app.myloyalink.com)', '');
   return L.join('\n');
 }

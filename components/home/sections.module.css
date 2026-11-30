@@ -160,9 +160,12 @@
 /* FAQ */
 .faq { background: var(--color-paper); color: var(--color-navy); padding: 120px 0; }
 .faqGrid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 60px; align-items: start; }
+.faqCompact { padding: 56px 0; border-top: 1px solid #DCE2EB; scroll-margin-top: 92px; }
+.faqCompact .h2dark { font-size: clamp(28px, 3.2vw, 40px); }
 .det { border-radius: 20px; background: #fff; margin-bottom: 12px; padding: 0 24px; box-shadow: 0 10px 30px -22px rgba(18, 27, 40, .4); }
 .det summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 0; font: 400 19px var(--font-display); }
 .det summary::-webkit-details-marker { display: none; }
+.det summary h3 { font: inherit; line-height: 1.35; letter-spacing: normal; text-wrap: pretty; }
 .det summary::after { content: ""; width: 12px; height: 12px; border-right: 2.5px solid var(--color-gold-3); border-bottom: 2.5px solid var(--color-gold-3); transform: rotate(45deg); transition: transform .3s var(--ease); flex: none; }
 .det[open] summary::after { transform: rotate(225deg); }
 .det p { padding: 0 0 22px; color: #4A5568; line-height: 1.6; }

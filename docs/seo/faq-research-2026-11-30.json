@@ -1,0 +1,128 @@
+{
+  "title": "Investigación de preguntas para las FAQ de MyLoyalink",
+  "reviewed_on": "2026-11-30",
+  "scope": "Investigación cualitativa de búsquedas públicas, conversaciones de Reddit y documentación oficial. Reescritura de FAQ en inglés y español.",
+  "limitations": [
+    "No se midieron volúmenes de búsqueda, dificultad de palabras clave ni frecuencia estadística de preguntas.",
+    "Las conversaciones de Reddit son opiniones y experiencias declaradas por sus autores; no verifican funciones de MyLoyalink ni resultados comerciales.",
+    "Las búsquedas en español devolvieron principalmente páginas de proveedores. Las preguntas en español adaptan las intenciones observadas; no se presentan como citas de usuarios hispanohablantes.",
+    "Los hilos iniciados por desarrolladores que promocionan sus propias herramientas se trataron como señales de baja confianza, no como validación independiente.",
+    "No se publicó ni se respondió a ninguna conversación en foros.",
+    "El formato de FAQ, los datos estructurados y llms.txt no garantizan recomendaciones ni citas en Google, ChatGPT o Claude."
+  ],
+  "sources": [
+    {
+      "id": "reddit-coffee-rewards",
+      "url": "https://www.reddit.com/r/coffeeshopowners/comments/1bdft2a/anyone_using_a_rewards_program_in_their_coffee/",
+      "kind": "original_public_discussion",
+      "observation": "Pregunta por experiencias con recompensas digitales y métodos de papel. Los comentarios contrastan costo, sencillez y comunicación posterior con clientes.",
+      "used_for": ["choose-platform", "paper-vs-digital", "pricing", "customer-app"]
+    },
+    {
+      "id": "reddit-square-loyalty",
+      "url": "https://www.reddit.com/r/coffeeshopowners/comments/1j8vw7v/square_loyalty/",
+      "kind": "original_public_discussion",
+      "observation": "Una persona que toma una cafetería pregunta si el programa genera ventas. La discusión incluye costo, adopción, descarga de apps y valor real del premio.",
+      "used_for": ["worth-it", "measure-results", "customer-app", "pricing"],
+      "caution": "No se copiaron precios ni afirmaciones sobre competidores como si fueran datos actuales verificados."
+    },
+    {
+      "id": "reddit-new-restaurant",
+      "url": "https://www.reddit.com/r/smallbusinessowner/comments/1scb78i/what_kind_of_loyalty_system_worked_for_you_as_a/",
+      "kind": "original_public_discussion",
+      "observation": "Un nuevo propietario de restaurante pide experiencias con sellos y puntos. Las respuestas destacan reglas fáciles de entender, ejecución del personal y premios alcanzables.",
+      "used_for": ["business-fit", "reward-rules", "join", "getting-started"]
+    },
+    {
+      "id": "reddit-worth-it",
+      "url": "https://www.reddit.com/r/Coffee_Shop/comments/1lwdxje/coffee_loyalty_programs_over_hyped/",
+      "kind": "original_public_discussion",
+      "observation": "Un futuro propietario pregunta si la fidelización merece la pena. Hay posturas distintas sobre comodidad, recompensas y costo; no existe consenso que permita prometer más ventas.",
+      "used_for": ["paper-vs-digital", "business-fit", "worth-it", "measure-results"]
+    },
+    {
+      "id": "reddit-pos-builder",
+      "url": "https://www.reddit.com/r/smallbusiness/comments/1pi68mj/how_are_you_all_handling_loyalty_programs_punch/",
+      "kind": "promotional_builder_discussion",
+      "observation": "Plantea la integración con POS y la carga de trabajo en mostrador, pero el autor está desarrollando su propio producto y las respuestas son escasas.",
+      "used_for": ["existing-pos"],
+      "confidence": "low; question discovery only"
+    },
+    {
+      "id": "google-ai-features",
+      "url": "https://developers.google.com/search/docs/appearance/ai-features",
+      "kind": "official_documentation",
+      "observation": "Las funciones de IA en Search mantienen los requisitos y prácticas fundamentales de SEO. El contenido útil y los datos estructurados coherentes con lo visible son la base, sin garantía de aparición."
+    },
+    {
+      "id": "google-wallet-setup",
+      "url": "https://support.google.com/wallet/answer/12059331?hl=en",
+      "kind": "official_documentation",
+      "observation": "Google Wallet puede requerir instalación y configuración. No se afirma que ya venga instalado en todos los teléfonos.",
+      "used_for": ["customer-app", "join"]
+    },
+    {
+      "id": "google-wallet-availability",
+      "url": "https://support.google.com/wallet/answer/12060037?hl=en",
+      "kind": "official_documentation",
+      "observation": "La disponibilidad y ciertas funciones de pases dependen del país, dispositivo y soporte correspondiente.",
+      "used_for": ["countries"]
+    },
+    {
+      "id": "apple-wallet-settings",
+      "url": "https://support.apple.com/en-md/guide/iphone/iphf8b1fc01e/ios",
+      "kind": "official_documentation",
+      "observation": "El usuario puede ajustar permisos de ubicación y notificaciones de Wallet.",
+      "used_for": ["notification-delivery"]
+    },
+    {
+      "id": "apple-wallet-relevance",
+      "url": "https://developer.apple.com/documentation/walletpasses/showing-a-pass-on-the-lock-screen",
+      "kind": "official_documentation",
+      "observation": "La relevancia del pase se configura con ubicaciones y fechas; el sistema controla su aparición en pantalla. No equivale a garantizar una alerta a una distancia exacta.",
+      "used_for": ["geopush"]
+    },
+    {
+      "id": "apple-wallet-messaging",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/wallet",
+      "kind": "official_documentation",
+      "observation": "Apple distingue la sugerencia de un pase relevante y los mensajes de cambio. Su documentación impone condiciones al uso de estos últimos."
+    },
+    {
+      "id": "anthropic-crawlers",
+      "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "kind": "official_documentation",
+      "observation": "Claude-SearchBot y Claude-User tienen funciones distintas de ClaudeBot. Se sustituyó el nombre no documentado Claude-Web por los agentes documentados."
+    },
+    {
+      "id": "openai-crawlers",
+      "url": "https://developers.openai.com/api/docs/bots",
+      "kind": "official_documentation",
+      "observation": "Se distingue OAI-SearchBot de GPTBot. El sitio mantiene permitido el acceso de búsqueda; no se presenta el permiso como garantía de cita."
+    }
+  ],
+  "search_intents": [
+    {"intent": "Comparar opciones", "candidate_queries_en": ["loyalty program for small business", "how to choose a loyalty platform for a coffee shop"], "candidate_queries_es": ["programa de fidelización para pequeños negocios", "cómo elegir un programa de lealtad para una cafetería"], "faq_ids": ["what-is", "choose-platform", "business-fit", "paper-vs-digital"]},
+    {"intent": "Entender costo y límites", "candidate_queries_en": ["digital loyalty card pricing", "loyalty program cost per customer"], "candidate_queries_es": ["cuánto cuesta una tarjeta de fidelización digital", "programa de fidelización sin cobro por cliente"], "faq_ids": ["pricing", "plan-selection", "customer-limits", "multiple-locations"]},
+    {"intent": "Reducir fricción de registro y mostrador", "candidate_queries_en": ["loyalty cards without a separate app", "loyalty program without changing POS"], "candidate_queries_es": ["tarjetas de lealtad sin app propia", "programa de fidelización sin cambiar la caja"], "faq_ids": ["customer-app", "join", "existing-pos", "stamp-permissions", "countries"]},
+    {"intent": "Entender recordatorios y compatibilidad", "candidate_queries_en": ["loyalty program inactive customer reminders", "Apple Wallet loyalty notifications"], "candidate_queries_es": ["recordatorios para clientes que no vuelven", "notificaciones de fidelización en Apple Wallet"], "faq_ids": ["notification-types", "inactive-customers", "geopush", "notification-delivery"]},
+    {"intent": "Evaluar resultado, datos y migración", "candidate_queries_en": ["are loyalty programs worth it for coffee shops", "how to measure a loyalty program"], "candidate_queries_es": ["vale la pena un programa de fidelización", "cómo medir resultados de un programa de lealtad"], "faq_ids": ["worth-it", "measure-results", "customer-data", "migration", "reward-rules", "getting-started"]}
+  ],
+  "candidate_query_status": "Las frases son propuestas editoriales basadas en las intenciones observadas. No son un reporte de consultas de Search Console, autocompletado ni volumen medido.",
+  "product_fact_sources": ["content/plans.ts", "content/features.ts", "content/industries.ts", "content/legal/privacy.en.md", "content/legal/privacy.es.md"],
+  "team_confirmation_needed": [
+    "Matriz de disponibilidad de cada automatización por plan.",
+    "Compatibilidad real con POS concretos y sincronización automática de compras.",
+    "Importación, exportación y traslado de saldos existentes por cuenta.",
+    "Mecanismo de entrega y condiciones de uso de cada tipo de aviso en Apple Wallet y Google Wallet."
+  ],
+  "implementation": {
+    "faq_questions_per_locale": 23,
+    "home_questions_per_locale": 7,
+    "locales": ["en", "es"],
+    "main_content": "content/faq.ts",
+    "readability": "Cinco grupos con enlaces de navegación, preguntas como encabezados y respuesta directa en el primer párrafo.",
+    "technical": "Respuestas en HTML generado en servidor, un FAQPage coherente con el contenido de la página, preguntas completas en ambos idiomas en llms-full.txt.",
+    "no_ai_ranking_claim": true
+  }
+}

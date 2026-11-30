@@ -1,4 +1,5 @@
 import type {Feature} from './types';
+import {getFaq} from './faq';
 
 export const features: Feature[] = [
   {
@@ -22,14 +23,14 @@ export const features: Feature[] = [
     },
     faqs: {
       en: [
-        {q: 'Do customers need to download an app?', a: 'No. Apple Wallet and Google Wallet come with their phone.'},
+        getFaq('customer-app', 'en'),
         {q: 'Can I change the card design later?', a: 'Yes. Update the logo, colors or layout from your dashboard.'},
-        {q: 'Does it work in my country?', a: 'It works wherever Apple Wallet and Google Wallet are available.'},
+        getFaq('countries', 'en'),
       ],
       es: [
-        {q: '¿Mis clientes tienen que descargar una app?', a: 'No. Apple Wallet y Google Wallet ya vienen en su celular.'},
+        getFaq('customer-app', 'es'),
         {q: '¿Puedo cambiar el diseño de la tarjeta después?', a: 'Sí. Cambia el logo, los colores o el diseño desde tu panel.'},
-        {q: '¿Funciona en mi país?', a: 'Funciona donde estén disponibles Apple Wallet y Google Wallet.'},
+        getFaq('countries', 'es'),
       ],
     },
   },
@@ -100,12 +101,12 @@ export const features: Feature[] = [
       en: [
         {q: 'How many announcements can I send?', a: 'Startup includes up to 4 per program, Business up to 8 and Enterprise up to 16.'},
         {q: 'Can I schedule for later?', a: 'Yes. Choose any future day and time, or send it now.'},
-        {q: 'Is it spam?', a: 'Only people who saved your card receive it, and they can remove the card anytime.'},
+        getFaq('notification-delivery', 'en'),
       ],
       es: [
         {q: '¿Cuántos anuncios puedo enviar?', a: 'Startup incluye hasta 4 por programa, Business hasta 8 y Enterprise hasta 16.'},
         {q: '¿Puedo programarlos para después?', a: 'Sí. Elige cualquier día y hora futuros, o envíalo ahora.'},
-        {q: '¿Es spam?', a: 'Solo lo reciben quienes guardaron tu tarjeta, y pueden quitarla cuando quieran.'},
+        getFaq('notification-delivery', 'es'),
       ],
     },
   },
@@ -130,12 +131,12 @@ export const features: Feature[] = [
     },
     faqs: {
       en: [
-        {q: 'Do customers need to share their location with an app?', a: 'No app is involved. The wallet card shows your message when the phone is near a spot you set.'},
+        getFaq('geopush', 'en'),
         {q: 'How many spots can I have?', a: '1 per program on Startup, up to 5 on Business and up to 10 on Enterprise.'},
         {q: 'What should I write?', a: 'Short and useful: a walk-in offer, a daily special or a reminder of a reward they can claim.'},
       ],
       es: [
-        {q: '¿Mis clientes tienen que compartir su ubicación con una app?', a: 'No hay ninguna app. La tarjeta del wallet muestra tu mensaje cuando el celular está cerca de un punto que definas.'},
+        getFaq('geopush', 'es'),
         {q: '¿Cuántos puntos puedo tener?', a: '1 por programa en Startup, hasta 5 en Business y hasta 10 en Enterprise.'},
         {q: '¿Qué debería escribir?', a: 'Algo corto y útil: una oferta sin cita, el especial del día o un premio que pueden canjear.'},
       ],
@@ -162,12 +163,12 @@ export const features: Feature[] = [
     },
     faqs: {
       en: [
-        {q: 'Can customers fake stamps?', a: 'No. Only your team can add stamps from the dashboard.'},
+        getFaq('stamp-permissions', 'en'),
         {q: 'Can I have more than one reward?', a: 'Yes. Place rewards at any milestone in the cycle.'},
         {q: 'What happens after the last stamp?', a: 'The customer redeems at the counter and a new cycle starts.'},
       ],
       es: [
-        {q: '¿Los clientes pueden falsificar sellos?', a: 'No. Solo tu equipo puede poner sellos desde el panel.'},
+        getFaq('stamp-permissions', 'es'),
         {q: '¿Puedo tener más de un premio?', a: 'Sí. Pon premios en cualquier meta del ciclo.'},
         {q: '¿Qué pasa después del último sello?', a: 'El cliente canjea en el mostrador y empieza un nuevo ciclo.'},
       ],
@@ -228,12 +229,12 @@ export const features: Feature[] = [
       en: [
         {q: 'Do stamps count in every location?', a: 'Yes, when the locations share one program.'},
         {q: 'Can each location have its own program?', a: 'Yes. Business includes up to 10 programs and Enterprise up to 50.'},
-        {q: 'Which plan do I need for several stores?', a: 'Most multi-location businesses start on Business. Large groups use Enterprise.'},
+        getFaq('plan-selection', 'en'),
       ],
       es: [
         {q: '¿Los sellos cuentan en todas las sucursales?', a: 'Sí, cuando las sucursales comparten un mismo programa.'},
         {q: '¿Cada sucursal puede tener su propio programa?', a: 'Sí. Business incluye hasta 10 programas y Enterprise hasta 50.'},
-        {q: '¿Qué plan necesito para varias tiendas?', a: 'La mayoría de los negocios con varias sucursales empieza con Business. Los grupos grandes usan Enterprise.'},
+        getFaq('plan-selection', 'es'),
       ],
     },
   },

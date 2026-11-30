@@ -5,6 +5,7 @@ import {features} from '@/content/features';
 import {plans} from '@/content/plans';
 import {ui} from '@/content/ui';
 import {homeFaq, homeSeo, sectionPages} from '@/content/pages';
+import {faqGroups} from '@/content/faq';
 
 const EMOJI = /\p{Extended_Pictographic}/u;
 const DASH = /[—–]/;
@@ -41,7 +42,7 @@ test.each(locales)('section pages have seo fields (%s)', (l) => {
 });
 
 test('no emoji or long dashes in any copy', () => {
-  for (const s of allStrings([industries, features, plans, ui, homeFaq, sectionPages])) {
+  for (const s of allStrings([industries, features, plans, ui, homeFaq, faqGroups, sectionPages])) {
     expect(EMOJI.test(s), s).toBe(false);
     expect(DASH.test(s), s).toBe(false);
   }

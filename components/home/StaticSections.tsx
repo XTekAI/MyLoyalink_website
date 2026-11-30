@@ -84,22 +84,22 @@ export function Pricing({locale, headingLevel = 2}: {locale: Locale; headingLeve
   );
 }
 
-export function Faq({locale, faqs, title}: {locale: Locale; faqs: FaqItem[]; title?: string}) {
+export function Faq({locale, faqs, title, id = 'faq', compact = false, structuredData = true}: {locale: Locale; faqs: FaqItem[]; title?: string; id?: string; compact?: boolean; structuredData?: boolean}) {
   const t = ui[locale];
   return (
-    <section className={s.faq} id="faq">
+    <section className={`${s.faq} ${compact ? s.faqCompact : ''}`} id={id}>
       <div className={`wrap ${s.faqGrid}`}>
         <h2 className={s.h2dark}>{title ?? t.fqH}</h2>
         <div>
           {faqs.map((f, i) => (
             <details key={f.q} open={i === 0} className={s.det}>
-              <summary>{f.q}</summary>
-              <p>{f.a}</p>
+              <summary><h3>{f.q}</h3></summary>
+              <p data-faq-answer>{f.a}</p>
             </details>
           ))}
         </div>
       </div>
-      <JsonLd data={faqLd(faqs)} />
+      {structuredData && <JsonLd data={faqLd(faqs)} />}
     </section>
   );
 }

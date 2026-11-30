@@ -6,7 +6,9 @@ import {Markdown, markdownHeadings} from '@/lib/md';
 import Link from 'next/link';
 import {ui} from '@/content/ui';
 import {homeFaq, sectionPages} from '@/content/pages';
-import {features} from '@/content/features';
+import {getAllFaqs, getFaqGroups} from '@/content/faq';
+import {faqLd} from '@/lib/seo';
+import {JsonLd} from '@/components/seo/JsonLd';
 import {Faq, FinalCta, HowItWorks, Pricing} from '@/components/home/StaticSections';
 import {Tale} from '@/components/home/Tale';
 import {Notifications} from '@/components/home/Notifications';
@@ -44,11 +46,21 @@ export function HowPage({locale}: {locale: Locale}) {
 
 export function FaqPage({locale}: {locale: Locale}) {
   const p = sectionPages.faq;
-  const all = [...homeFaq[locale], ...features.map((f) => f.faqs[locale][0])];
+  const groups = getFaqGroups(locale);
   return (
     <>
-      <PageHero h1={p.h1[locale]} intro={p.intro[locale]} crumbs={crumbsFor(locale, 'faq')} />
-      <Faq locale={locale} faqs={all} title={ui[locale].faqH} />
+      <PageHero h1={p.h1[locale]} intro={p.intro[locale]} crumbs={crumbsFor(locale, 'faq')}>
+        <nav className={s.faqTopics} aria-label={locale === 'es' ? 'Temas de preguntas frecuentes' : 'Frequently asked question topics'}>
+          {groups.map(group => <a key={group.id} href={`#faq-${group.id}`}>{group.title}</a>)}
+        </nav>
+        <div className={s.faqHelp}>
+          <Link href={pathFor(locale, 'pricing')}>{ui[locale].nPricing}</Link>
+          <Link href={pathFor(locale, 'how')}>{ui[locale].nHow}</Link>
+          <Link href={pathFor(locale, 'privacy')}>{sectionPages.privacy.h1[locale]}</Link>
+        </div>
+      </PageHero>
+      {groups.map(group => <Faq key={group.id} locale={locale} faqs={group.faqs} title={group.title} id={`faq-${group.id}`} compact structuredData={false} />)}
+      <JsonLd data={faqLd(getAllFaqs(locale))} />
       <FinalCta locale={locale} />
     </>
   );

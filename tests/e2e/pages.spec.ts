@@ -72,3 +72,21 @@ test('legal text is the production text', async ({page}) => {
   await page.goto('/es/politica-de-privacidad');
   await expect(page.locator('article')).toContainText('MyLoyalink es operado por Xtek AI LLC');
 });
+
+test('FAQ topics link to distinct sections with matching structured answers', async ({page}) => {
+  await page.setViewportSize({width: 360, height: 800});
+  await page.goto('/es/preguntas-frecuentes');
+  const topics = page.getByRole('navigation', {name: 'Temas de preguntas frecuentes'}).locator('a');
+  await expect(topics).toHaveCount(5);
+  for (const href of await topics.evaluateAll(links => links.map(a => a.getAttribute('href')!))) {
+    await expect(page.locator(href)).toHaveCount(1);
+  }
+  await topics.nth(3).click();
+  const pricing = page.locator('#faq-plans');
+  await expect(pricing.getByRole('heading', {name: 'Precios, planes y crecimiento'})).toBeInViewport();
+  await expect(pricing.locator('details').first().locator('[data-faq-answer]')).toContainText('$29');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
+  const schemas = (await page.locator('script[type="application/ld+json"]').allTextContents()).map(s => JSON.parse(s)).filter(s => s['@type'] === 'FAQPage');
+  expect(schemas).toHaveLength(1);
+  expect(schemas[0].mainEntity).toHaveLength(await page.locator('details summary h3').count());
+});

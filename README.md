@@ -27,6 +27,7 @@ npm run start
 - 48 páginas: 24 por idioma, con slugs traducidos y cambio de idioma entre páginas equivalentes.
 - Home con teléfonos animados, historia de Ana con scroll también en móvil, industrias, sellos, notificaciones, configurador, precios y preguntas frecuentes.
 - Siete industrias y siete funciones, además de precios, cómo funciona, nosotros y páginas legales.
+- FAQ con 23 preguntas por idioma en cinco grupos y siete preguntas seleccionadas para la home. Las respuestas también se publican completas en el HTML y en el índice bilingüe `llms-full.txt`.
 - Privacidad, términos y cookies cotejados con las páginas publicadas de MyLoyalink, incluidas sus fechas de vigencia. Las capturas de texto de referencia están en `tests/fixtures/legal-production.json`.
 - Página 404 personalizada en ambos idiomas. Ejemplo: `/es/no-existe`.
 - Metadatos, canonical, hreflang, JSON-LD, sitemap, robots, Open Graph y archivos `llms.txt`.
@@ -57,13 +58,14 @@ npm run e2e
 PLAYWRIGHT_CHANNEL=chrome npm run e2e
 ```
 
-Validación de la entrega: **156 pruebas unitarias y 128 pruebas de navegador aprobadas**, lint y compilación correctos. Las pruebas de navegador verifican, entre otros puntos, ausencia de desbordamiento a 360 px, cambio de idioma, scroll móvil, botón de prueba gratis, contenido legal y respuestas HTTP 404.
+Validación de la entrega: **161 pruebas unitarias y 129 pruebas de navegador aprobadas**, lint y compilación correctos. Las pruebas de navegador verifican, entre otros puntos, ausencia de desbordamiento a 360 px, cambio de idioma, scroll móvil, botón de prueba gratis, contenido legal, navegación de FAQ y respuestas HTTP 404.
 
 ## Dónde editar
 
 | Área | Archivos |
 | --- | --- |
 | Copy y traducciones | `content/` |
+| Preguntas frecuentes | `content/faq.ts` |
 | Textos legales | `content/legal/` |
 | Home y animaciones | `components/home/` |
 | Plantillas de páginas | `components/templates/` |
@@ -71,6 +73,12 @@ Validación de la entrega: **156 pruebas unitarias y 128 pruebas de navegador ap
 | Slugs y resolución de rutas | `content/slugs.ts`, `lib/routes.ts` |
 | Registro y acceso | `lib/links.ts` |
 | Dominio y SEO | `lib/seo.ts`, `app/sitemap.ts`, `app/robots.ts` |
+
+## Investigación de preguntas frecuentes
+
+Las FAQ responden dudas sobre elección de plataforma, costo, app del cliente, uso junto a la caja, recordatorios, privacidad y medición de resultados. Las fuentes públicas, las intenciones de búsqueda propuestas y las funciones pendientes de confirmar están documentadas en [la investigación de FAQ](docs/seo/faq-research-2026-11-30.json).
+
+La investigación es cualitativa. Las frases de búsqueda son propuestas editoriales basadas en conversaciones y resultados públicos; no representan volúmenes medidos. Las respuestas y el marcado estructurado están alineados, y su formato no garantiza que un buscador o una IA recomiende la marca.
 
 ## Puntos para integrar en producción
 

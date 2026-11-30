@@ -1,5 +1,4 @@
-import type {L} from '@/lib/i18n';
-import type {Faq, SectionPage} from './types';
+import type {SectionPage} from './types';
 
 export const homeSeo: SectionPage = {
   keyword: {en: 'digital loyalty program', es: 'programa de fidelización digital'},
@@ -52,8 +51,8 @@ export const sectionPages: Record<'pricing' | 'how' | 'faq' | 'about' | 'feature
     keyword: {en: 'digital loyalty card questions', es: 'preguntas sobre tarjetas de fidelidad digitales'},
     h1: {en: 'Digital loyalty card questions, answered', es: 'Preguntas sobre tarjetas de fidelidad digitales, respondidas'},
     title: {en: 'Digital Loyalty Card FAQ | MyLoyalink', es: 'Preguntas frecuentes | MyLoyalink'},
-    description: {en: 'Answers about wallet cards, notifications, GeoPush, plans and setup. Everything owners ask before starting with MyLoyalink.', es: 'Respuestas sobre tarjetas en el wallet, notificaciones, GeoPush, planes y configuración. Todo lo que preguntan los dueños antes de empezar.'},
-    intro: {en: 'Still have questions? Write to info@myloyalink.com.', es: '¿Tienes más preguntas? Escríbenos a info@myloyalink.com.'},
+    description: {en: 'Compare loyalty options for your business. Answers about MyLoyalink pricing, wallet cards, POS workflow, reminders, customer data and results.', es: 'Elige un programa para tu negocio. Respuestas sobre precios de MyLoyalink, tarjetas, caja, recordatorios, datos de clientes y resultados.'},
+    intro: {en: 'What to check before choosing a loyalty platform, and how MyLoyalink works for your business and your customers.', es: 'Qué revisar antes de elegir una plataforma de fidelización y cómo funciona MyLoyalink para tu negocio y tus clientes.'},
   },
   about: {
     keyword: {en: 'about myloyalink', es: 'sobre myloyalink'},
@@ -78,21 +77,4 @@ export const sectionPages: Record<'pricing' | 'how' | 'faq' | 'about' | 'feature
   },
 };
 
-export const homeFaq: L<Faq[]> = {
-  en: [
-    {q: 'Do my customers need to download an app?', a: 'No. The card lives in Apple Wallet or Google Wallet, which are already on their phone.'},
-    {q: 'What kind of business can use it?', a: 'Any business where customers come back: barbershops, beauty and nail salons, restaurants, coffee shops, mobile detailing, retail stores and more.'},
-    {q: 'Does it work in my country?', a: 'Yes. It works wherever Apple Wallet and Google Wallet are available, in English and Spanish.'},
-    {q: 'What notifications can I send?', a: 'Three kinds: automatic ones (birthday, loyalty anniversary, inactivity and reward almost there), GeoPush when customers are nearby, and your own announcements scheduled for the day and time you choose.'},
-    {q: 'How long does setup take?', a: 'Most businesses design the card, print the QR and start stamping the same day.'},
-    {q: 'Is there a free trial?', a: 'Yes. Every plan starts with a 14-day free trial, no credit card to begin.'},
-  ],
-  es: [
-    {q: '¿Mis clientes tienen que descargar una app?', a: 'No. La tarjeta vive en Apple Wallet o Google Wallet, que ya vienen en su celular.'},
-    {q: '¿Qué tipo de negocio puede usarlo?', a: 'Cualquier negocio donde los clientes regresan: barberías, salones de belleza y de uñas, restaurantes, cafeterías, detailing móvil, tiendas y más.'},
-    {q: '¿Funciona en mi país?', a: 'Sí. Funciona donde estén disponibles Apple Wallet y Google Wallet, en inglés y en español.'},
-    {q: '¿Qué notificaciones puedo enviar?', a: 'Tres tipos: automáticas (cumpleaños, aniversario, inactividad y premio a la vuelta), GeoPush cuando tus clientes están cerca y tus propios anuncios programados para el día y la hora que elijas.'},
-    {q: '¿Cuánto tarda la configuración?', a: 'La mayoría de los negocios diseña la tarjeta, imprime el QR y empieza a sellar el mismo día.'},
-    {q: '¿Hay prueba gratis?', a: 'Sí. Todos los planes empiezan con 14 días gratis, sin tarjeta de crédito.'},
-  ],
-};
+export {homeFaq} from './faq';

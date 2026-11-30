@@ -21,7 +21,7 @@ test('robots allows crawlers and AI bots and points to the sitemap', () => {
   const r = robots();
   const rules = Array.isArray(r.rules) ? r.rules : [r.rules];
   const agents = rules.flatMap((x) => (Array.isArray(x.userAgent) ? x.userAgent : [x.userAgent]));
-  expect(agents).toEqual(expect.arrayContaining(['*', 'GPTBot', 'ClaudeBot', 'PerplexityBot', 'Google-Extended']));
+  expect(agents).toEqual(expect.arrayContaining(['*', 'GPTBot', 'OAI-SearchBot', 'ClaudeBot', 'Claude-SearchBot', 'PerplexityBot', 'Google-Extended']));
   expect(rules.every((x) => x.allow === '/')).toBe(true);
   expect(r.sitemap).toBe('https://www.myloyalink.com/sitemap.xml');
   expect(r.host).toBeUndefined();
