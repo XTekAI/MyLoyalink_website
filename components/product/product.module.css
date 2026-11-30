@@ -1,0 +1,50 @@
+/* Phone */
+.phone { color: #fff; width: 270px; height: 560px; border-radius: 46px; background: #0A0F17; padding: 10px; flex: none; position: relative;
+  box-shadow: 0 0 0 1.5px #3a475b, 0 40px 80px -20px rgba(0, 0, 0, .7); }
+.screen { position: relative; width: 100%; height: 100%; border-radius: 37px; overflow: hidden; background: #0F1726; }
+.island { position: absolute; top: 9px; left: 50%; transform: translateX(-50%); width: 92px; height: 27px; background: #000; border-radius: 20px; z-index: 9;
+  display: flex; align-items: center; justify-content: center; font: 700 11px var(--font-body); color: #fff; transition: width .5s var(--pop), height .5s var(--pop); }
+.islandBig { width: 200px; height: 34px; }
+.status { display: flex; justify-content: space-between; padding: 15px 24px 0; font: 700 12px var(--font-body); }
+.walletTitle { padding: 30px 18px 2px; font: 400 24px var(--font-display); }
+.lock { background: radial-gradient(120% 70% at 50% 0%, #3A4D6B, #0B111C); }
+.clock { text-align: center; padding-top: 56px; }
+.clockTime { font: 400 64px var(--font-display); line-height: 1; }
+.clockDate { font-weight: 700; color: #C9D2DF; margin-top: 6px; font-size: 14px; }
+
+/* Pass */
+.pass { margin: 12px; border-radius: 20px; padding: 16px; position: relative; overflow: hidden; color: #fff;
+  background: linear-gradient(150deg, var(--c2, #2C3C55), var(--c1, #121B28)); border: 1px solid rgba(255, 255, 255, .12); transition: background .7s var(--ease); }
+.pass::after { content: ""; position: absolute; right: -40px; top: -40px; width: 140px; height: 140px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(242, 176, 6, .22), transparent 70%); pointer-events: none; }
+.passHead { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.brand { display: flex; align-items: center; gap: 9px; font: 700 14px var(--font-body); }
+.badge { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--color-gold); color: var(--color-navy); font: 400 14px var(--font-display); flex: none; }
+.label { font: 700 9.5px var(--font-body); letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 255, 255, .6); }
+.foot { display: flex; justify-content: space-between; align-items: flex-end; }
+.count { font: 400 22px var(--font-display); }
+.bars { height: 46px; margin-top: 14px; border-radius: 8px; background: #fff; display: flex; gap: 2px; padding: 7px 10px; }
+.bars i { flex: 1; background: #121B28; }
+.bars i:nth-child(3n) { flex: .4; }
+.bars i:nth-child(4n) { background: #fff; }
+
+/* Stamps */
+.stamps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin: 16px 0 14px; }
+.stamp { aspect-ratio: 1; border-radius: 50%; border: 1.6px dashed rgba(255, 255, 255, .28); display: grid; place-items: center; color: var(--color-gold);
+  transition: transform .45s var(--pop), background .3s, border-color .3s; }
+.stamp.on { border: 0; transform: scale(1.06); background: radial-gradient(circle at 35% 30%, var(--color-gold-2), var(--color-gold) 60%, var(--color-gold-3));
+  box-shadow: 0 4px 12px -2px rgba(242, 176, 6, .6); }
+.stamp.on::after { content: ""; width: 34%; height: 34%; border-radius: 50%; background: var(--color-navy); opacity: .85; }
+.stamp.gift { border-color: rgba(242, 176, 6, .6); }
+
+/* Notification */
+.note { border-radius: 20px; padding: 11px 12px; display: flex; gap: 10px; background: rgba(245, 246, 250, .95); color: #111;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, .3); text-align: left; }
+.noteIcon { width: 36px; height: 36px; flex: none; border-radius: 10px; background: var(--color-navy); display: grid; place-items: center; overflow: hidden; }
+.noteIcon img { width: 34px; height: 34px; }
+.noteText { font-size: 12.5px; line-height: 1.35; font-weight: 600; }
+.noteHead { display: flex; justify-content: space-between; gap: 8px; font-weight: 700; }
+.noteHead span { color: #777; font-weight: 600; }
+.hidden { transform: translateY(-24px) scale(.94); opacity: 0; }
+.shown { transform: none; opacity: 1; }
+.anim { transition: transform .6s var(--pop), opacity .5s var(--ease); }
