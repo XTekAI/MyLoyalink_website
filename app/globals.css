@@ -1,239 +1,44 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #455A76;
-  --color-secondary: #F4F6F9;
-  --color-accent: #F2B006;
-  --color-accent-dark: #D79005;
-  --font-sans: var(--font-sans);
-  --font-display: var(--font-display);
+  --color-navy: #121B28;
+  --color-navy-2: #2C3C55;
+  --color-navy-3: #182334;
+  --color-navy-4: #394D6A;
+  --color-gold: #F2B006;
+  --color-gold-2: #F8D237;
+  --color-gold-3: #D79005;
+  --color-paper: #F2F4F8;
+  --color-ink: #14161C;
+  --color-mut: #9AA6B8;
+  --font-display: var(--font-display), Righteous, sans-serif;
+  --font-body: var(--font-body), Quicksand, sans-serif;
+  --font-accent: var(--font-accent), Righteous, sans-serif;
 }
 
-@utility font-display {
-  font-family: var(--font-display);
+:root {
+  --ease: cubic-bezier(.32, .72, 0, 1);
+  --pop: cubic-bezier(.3, 1.5, .5, 1);
+  --line: rgba(255, 255, 255, .09);
 }
 
-/* Uiverse Button Effect - Standard CSS Classes for Stability */
-.uiverse-button {
-  position: relative;
-  transition: all 0.2s ease;
-  z-index: 1;
-}
-
-.uiverse-button:active {
-  transform: scale(0.96);
-}
-
-.uiverse-button::before,
-.uiverse-button::after {
-  position: absolute;
-  content: "";
-  width: 150%;
-  left: 50%;
-  height: 100%;
-  transform: translateX(-50%);
-  z-index: -1;
-  background-repeat: no-repeat;
-}
-
-.uiverse-button:hover::before {
-  top: -70%;
-  background-image: radial-gradient(circle, #F2B006 20%, transparent 20%),
-    radial-gradient(circle, transparent 20%, #F2B006 20%, transparent 30%),
-    radial-gradient(circle, #F2B006 20%, transparent 20%),
-    radial-gradient(circle, #F2B006 20%, transparent 20%),
-    radial-gradient(circle, transparent 10%, #F2B006 15%, transparent 20%),
-    radial-gradient(circle, #F2B006 20%, transparent 20%),
-    radial-gradient(circle, #F2B006 20%, transparent 20%),
-    radial-gradient(circle, #F2B006 20%, transparent 20%),
-    radial-gradient(circle, #F2B006 20%, transparent 20%);
-  background-size: 10% 10%, 20% 20%, 15% 15%, 20% 20%, 18% 18%, 10% 10%, 15% 15%,
-    10% 10%, 18% 18%;
-  background-position: 50% 120%;
-  animation: greentopBubbles 0.6s ease forwards;
-}
-
-@keyframes greentopBubbles {
-  0% {
-    background-position: 5% 90%, 10% 90%, 10% 90%, 15% 90%, 25% 90%, 25% 90%,
-      40% 90%, 55% 90%, 70% 90%;
-  }
-  50% {
-    background-position: 0% 80%, 0% 20%, 10% 40%, 20% 0%, 30% 30%, 22% 50%,
-      50% 50%, 65% 20%, 90% 30%;
-  }
-  100% {
-    background-position: 0% 70%, 0% 10%, 10% 30%, 20% -10%, 30% 20%, 22% 40%,
-      50% 40%, 65% 10%, 90% 20%;
-    background-size: 0% 0%, 0% 0%, 0% 0%, 0% 0%, 0% 0%, 0% 0%;
-  }
-}
-
-.uiverse-button:hover::after {
-  bottom: -70%;
-  background-image: radial-gradient(circle, #F2B006 20%, transparent 20%),
-    radial-gradient(circle, #F2B006 20%, transparent 20%),
-    radial-gradient(circle, transparent 10%, #F2B006 15%, transparent 20%),
-    radial-gradient(circle, #F2B006 20%, transparent 20%),
-    radial-gradient(circle, #F2B006 20%, transparent 20%),
-    radial-gradient(circle, #F2B006 20%, transparent 20%),
-    radial-gradient(circle, #F2B006 20%, transparent 20%);
-  background-size: 15% 15%, 20% 20%, 18% 18%, 20% 20%, 15% 15%, 20% 20%, 18% 18%;
-  background-position: 50% 0%;
-  animation: greenbottomBubbles 0.6s ease forwards;
-}
-
-@keyframes greenbottomBubbles {
-  0% {
-    background-position: 10% -10%, 30% 10%, 55% -10%, 70% -10%, 85% -10%,
-      70% -10%, 70% 0%;
-  }
-  50% {
-    background-position: 0% 80%, 20% 80%, 45% 60%, 60% 100%, 75% 70%, 95% 60%,
-      105% 0%;
-  }
-  100% {
-    background-position: 0% 90%, 20% 90%, 45% 70%, 60% 110%, 75% 80%, 95% 70%,
-      110% 10%;
-    background-size: 0% 0%, 0% 0%, 0% 0%, 0% 0%, 0% 0%, 0% 0%;
-  }
-}
-
-/* Uiverse Card Effect - Plan Cards */
-.plan {
-  border-radius: 24px;
-  box-shadow: 0 30px 30px -25px rgba(27, 58, 92, 0.15);
-  padding: 10px;
-  background-color: #fff;
-  color: #111827;
-  width: 100%;
-}
-
-.plan strong {
-  font-weight: 600;
-  color: #2C3C55;
-}
-
-.plan .inner {
-  align-items: flex-start;
-  padding: 20px;
-  padding-top: 40px;
-  background-color: #F4F6F9;
-  border-radius: 20px;
-  position: relative;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-}
-
-.plan .pricing {
-  position: absolute;
-  top: 0;
-  right: 0;
-  background-color: #EAF0FA;
-  border-radius: 99em 0 0 99em;
-  display: flex;
-  align-items: center;
-  padding: 0.625em 0.75em;
-  font-size: 1.25rem;
-  font-weight: 600;
-  color: #455A76;
-}
-
-.plan .pricing small {
-  color: #D79005;
-  font-size: 0.75em;
-  margin-left: 0.25em;
-}
-
-.plan .title {
-  font-weight: 700;
-  font-size: 1.25rem;
-  color: #455A76;
-}
-
-.plan .title + * {
-  margin-top: 0.75rem;
-}
-
-.plan .info {
-  margin-bottom: 0;
-}
-
-.plan .info + * {
-  margin-top: 1rem;
-}
-
-.plan .features {
-  display: flex;
-  flex-direction: column;
-  padding: 0;
-  margin: 0;
-  list-style: none;
-  flex-grow: 1;
-}
-
-.plan .features li {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-size: 0.875rem;
-}
-
-.plan .features li + * {
-  margin-top: 0.75rem;
-}
-
-.plan .features .icon {
-  background-color: #F2B006;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: #fff;
-  border-radius: 50%;
-  width: 20px;
-  height: 20px;
-  flex-shrink: 0;
-}
-
-.plan .features .icon svg {
-  width: 14px;
-  height: 14px;
-}
-
-.plan .features + * {
-  margin-top: 1.5rem;
-}
-
-.plan .action {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: end;
-}
-
-.plan .plan-button {
-  background-color: #455A76;
-  border-radius: 6px;
-  color: #fff;
-  font-weight: 500;
-  font-size: 1rem;
-  text-align: center;
-  border: 0;
-  outline: 0;
-  width: 100%;
-  padding: 0.625em 0.75em;
-  text-decoration: none;
-  transition: background-color 0.2s;
-  cursor: pointer;
-}
-
-.plan .plan-button:hover, .plan .plan-button:focus {
-  background-color: #F2B006;
-}
-
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
 body {
-  background-color: var(--color-secondary);
-  color: #111827;
-  overflow-x: hidden;
+  margin: 0;
+  background: var(--color-navy);
+  color: #fff;
+  font-family: var(--font-body);
+  font-weight: 600;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+h1, h2, h3, .font-display { font-family: var(--font-display); font-weight: 400; letter-spacing: -.01em; line-height: 1.02; text-wrap: balance; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 28px); }
+:focus-visible { outline: 3px solid var(--color-gold); outline-offset: 3px; border-radius: 8px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
