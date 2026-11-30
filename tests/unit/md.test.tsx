@@ -22,3 +22,11 @@ test('keeps original emphasis and policy links without allowing executable URLs'
   expect(doc.querySelectorAll('a')).toHaveLength(1);
   expect(doc.querySelector('a')?.getAttribute('href')).toBe('/en/cookie-policy');
 });
+
+test('Windows line endings preserve legal paragraphs, headings and lists', () => {
+  const source = 'Effective date.\r\n\r\n## Privacy\r\n\r\nFirst paragraph.\r\n\r\n- One\r\n\r\n- Two\r\n';
+  const doc = new DOMParser().parseFromString(renderToStaticMarkup(<Markdown source={source} />), 'text/html');
+  expect(Array.from(doc.querySelectorAll('p')).map(el => el.textContent)).toEqual(['Effective date.', 'First paragraph.']);
+  expect(doc.querySelector('h2')?.textContent).toBe('Privacy');
+  expect(Array.from(doc.querySelectorAll('li')).map(el => el.textContent)).toEqual(['One', 'Two']);
+});

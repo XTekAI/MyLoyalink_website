@@ -3,7 +3,7 @@ export function headingId(text: string) {
 }
 
 export function markdownHeadings(source: string) {
-  return source.split('\n').filter(line => line.startsWith('## ')).map(line => ({text: line.slice(3), id: headingId(line.slice(3))}));
+  return source.replace(/\r\n?/g, '\n').split('\n').filter(line => line.startsWith('## ')).map(line => ({text: line.slice(3), id: headingId(line.slice(3))}));
 }
 
 /** Safe inline formatting for the original policy's emphasis and links. Never renders raw HTML. */
@@ -18,7 +18,7 @@ function inline(text: string): React.ReactNode[] {
 
 /** Minimal markdown subset for verbatim legal content. */
 export function Markdown({source}: {source: string}) {
-  const blocks = source.split(/\n{2,}/).map((b) => b.trim()).filter(Boolean);
+  const blocks = source.replace(/\r\n?/g, '\n').split(/\n{2,}/).map((b) => b.trim()).filter(Boolean);
   const out: React.ReactNode[] = [];
   let items: string[] = [];
   const flush = () => {
