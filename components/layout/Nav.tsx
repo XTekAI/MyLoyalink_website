@@ -14,7 +14,7 @@ export function Nav({locale}: {locale: Locale}) {
     {href: pathFor(locale, 'industries'), label: t.nIndustries},
     {href: pathFor(locale, 'how'), label: t.nHow},
     {href: pathFor(locale, 'pricing'), label: t.nPricing},
-    {href: pathFor(locale, 'faq'), label: t.faqH},
+    {href: pathFor(locale, 'faq'), label: 'FAQ'},
   ];
   return (
     <header className={s.nav}>

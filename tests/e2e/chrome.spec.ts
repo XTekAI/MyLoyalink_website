@@ -9,7 +9,7 @@ for (const locale of ['en', 'es'] as const) {
       const mobile = width <= 1200;
       if (mobile) await page.getByRole('button', {name: locale === 'en' ? 'Open menu' : 'Abrir menú'}).click();
       const nav = mobile ? page.getByRole('dialog') : page.locator('header');
-      const faq = nav.getByRole('link', {name: locale === 'en' ? 'Frequently asked questions' : 'Preguntas frecuentes', exact: true});
+      const faq = nav.getByRole('link', {name: 'FAQ', exact: true});
       await expect(faq).toBeVisible();
       await expect(nav.getByRole('link', {name: locale === 'en' ? 'Log in' : 'Entrar', exact: true})).toHaveAttribute('href', 'https://app.myloyalink.com/sign-in?redirectUrl=/');
       await expect(nav.getByRole('link', {name: locale === 'en' ? 'Start free trial' : 'Prueba gratis', exact: true})).toHaveAttribute('href', 'https://app.myloyalink.com/sign-up');
